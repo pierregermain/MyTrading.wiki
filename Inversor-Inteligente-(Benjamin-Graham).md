@@ -5,3 +5,9 @@
 ## Valoración empresarial
 
  - en empresas privadas se hace sobre el patrimonio neto (no hay acciones públicas)
+
+ - Buenas empresas:
+    - precio cercano al valor de su activo
+    - ver crecimiento a largo plazo
+    - quizás las empresas energéticas
+    - empresas de moda que han bajado en una crisis, para venderlas cuando haya burbuja
