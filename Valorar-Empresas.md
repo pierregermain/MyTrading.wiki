@@ -16,11 +16,11 @@ Sirve para ver si la acción es cara o no.
 
 Ejemplo:
 
-|       | EMPRESA | Utilidad  | Nº Acciones | Precio acción real | Precio acción mercado | UPA / EPS | P/VL  |                       |
+|  Año     | EMPRESA | Utilidad  | Nº Acciones | Precio acción real | Precio acción mercado | UPA / EPS | P/VL  |                       |
 |-------|---------|-----------|-------------|--------------------|-----------------------|-----------|-------|-----------------------|
-| AÑO 0 | 1000    | 0         | 1000        | 1                  | 10                    | 0         | 10.00 | Acción sobrevalorada  |
-| AÑO 1 | 1000    | 100       | 1000        | 1.1                | 10                    | 0.1       | 9.00  | Acción sobrevalorada  |
-| AÑO 2 | 1000    | 2000      | 1000        | 3                  | 3                     | 2         | 1.00  | Acción al precio real |
-| AÑO 2 | 1000    | 2000      | 1000        | 3                  | 2                     | 2         | 0.67  | Acción subvalorada    |
+|  0 | 1000    | 0         | 1000        | 1                  | 10                    | 0         | 10.00 | Acción sobrevalorada  |
+|  1 | 1000    | 100       | 1000        | 1.1                | 10                    | 0.1       | 9.00  | Acción sobrevalorada  |
+|  2 | 1000    | 2000      | 1000        | 3                  | 3                     | 2         | 1.00  | Acción al precio real |
+|  3 | 1000    | 2000      | 1000        | 3                  | 2                     | 2         | 0.67  | Acción subvalorada    |
 
 
