@@ -16,9 +16,13 @@ UPA = Utilidad / Número de acciones
 
 ----
 
-## P/VL (P/B)
+## Ratio P/VL (P/B Ratio)
 
-P/VL es la relación del Precio por Valor en Libros. Sirve para ver si la acción es cara o no.
+P/VL es la relación del Precio por Valor en Libros. Sirve para ver si la acción es cara o no. Cuanto mayor sea el número más sobrevalorada es la acción (más cara).
+
+```
+PVL = Precio acción real / Precio acción en mercado
+```
 
 Ejemplo:
 
