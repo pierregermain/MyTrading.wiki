@@ -16,6 +16,10 @@ Upa =
 |---|
 | N* de acciones   |
 
+```
+UPA = Utilidad / Número de acciones
+```
+
 ----
 
 ## P/VL (P/B)
