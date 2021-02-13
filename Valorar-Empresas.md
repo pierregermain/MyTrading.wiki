@@ -8,7 +8,13 @@ Una vez que la empresa empieza a facturar, hay un valor de Utilidad que es lo qu
 
 ## UPA (EPS)
 
-Es la Utilidad por acción, es decir lo que la empresa gana por acción. Sirve para ver si la empresa gana o pierde dinero
+Es la Utilidad por acción, es decir lo que la empresa gana por acción. Sirve para ver si la empresa gana o pierde dinero.
+
+UPA = 
+
+h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
+
+
 
 ## P/VL (P/B)
 
