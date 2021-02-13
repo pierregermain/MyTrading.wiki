@@ -11,7 +11,7 @@ Una vez que la empresa empieza a facturar, hay un valor de Utilidad que es lo qu
 Es la Utilidad por acción, es decir lo que la empresa gana por acción. Sirve para ver si la empresa gana o pierde dinero.
 
 
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;UPA=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 
 ---
 
