@@ -8,13 +8,7 @@ Una vez que la empresa empieza a facturar, hay un valor de Utilidad que es lo qu
 
 ## UPA (EPS)
 
-Es la Utilidad por acción, es decir lo que la empresa gana por acción. Sirve para ver si la empresa gana o pierde dinero.
-
-
-Upa = 
-| Utilidad  |
-|---|
-| N* de acciones   |
+Es la Utilidad por acción (Earning per Share), es decir lo que la empresa gana por acción. Sirve para ver si la empresa gana o pierde dinero.
 
 ```
 UPA = Utilidad / Número de acciones
@@ -24,7 +18,7 @@ UPA = Utilidad / Número de acciones
 
 ## P/VL (P/B)
 
-Sirve para ver si la acción es cara o no.
+P/VL es la relación del Precio por Valor en Libros. Sirve para ver si la acción es cara o no.
 
 Ejemplo:
 
