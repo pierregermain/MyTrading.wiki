@@ -15,9 +15,11 @@ Es la Utilidad por acción, es decir lo que la empresa gana por acción. Sirve p
 
 ---
 
-|   |   |
-H = |---|---|
-|   |   |
+H = 
+
+|   |
+|---|
+|   |
 
 ----
 
