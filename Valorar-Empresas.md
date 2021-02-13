@@ -14,7 +14,15 @@ Es la Utilidad por acción (Earning per Share), es decir lo que la empresa gana 
 UPA = Utilidad / Número de acciones
 ```
 
-----
+## Ratio UPA (P/E Ratio)
+
+El Price to Earning Ratio sirve para comparar dos empresas iguales.
+ - Si el valor es alto esta sobrevalorada la acción
+
+```
+P/E Ratio = Valor acción en mercado / EPS
+```
+
 
 ## Ratio P/VL (P/B Ratio)
 
