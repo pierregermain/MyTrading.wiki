@@ -12,3 +12,5 @@
     - ver crecimiento a largo plazo
     - quizás las empresas energéticas
     - empresas de moda que han bajado en una crisis, para venderlas cuando haya burbuja
+
+# T20
