@@ -1,3 +1,4 @@
+Multi indicators MA, EMA, MA CRoss, Parabolic Sar
 ```
 //
 // @author ghasrfakhri
@@ -42,4 +43,21 @@ plot(cross(eMid, eSlow) ? eMid : na, style = cross, linewidth = 4, title="Mid-Sl
 
 plot(cross(sMid, sFast) ? sFast : na, style = cross, linewidth = 4, title="Fast-Mid Simple Cross")
 plot(cross(eMid, eFast) ? eFast : na, style = cross, linewidth = 4, title="Fast-Mid Exp Cross")
+```
+
+Indicator MA 200
+```
+//
+// @author p13germain
+//
+study(title="200 MA", shorttitle="200 MA", overlay=true)
+
+// Período de la MA
+slowPeriods = input(200, minval=1, title="Slow Periods")
+
+// Cálculo de la MA de 200 períodos
+sSlow = sma(close, slowPeriods)
+
+// Plot de la MA de 200 períodos
+plot(sSlow, color=color.blue, linewidth=2, title="200 SMA")
 ```
