@@ -48,16 +48,17 @@ plot(cross(eMid, eFast) ? eFast : na, style = cross, linewidth = 4, title="Fast-
 Indicator MA 200
 ```
 //
-// @author p13germain
+// @author ghasrfakhri
 //
-study(title="200 MA", shorttitle="200 MA", overlay=true)
+study(title="Multi Indicators- MA 200",shorttitle="Multi Indicator Pierre", overlay=true)
 
-// Período de la MA
 slowPeriods = input(200, minval=1, title="Slow Periods")
 
-// Cálculo de la MA de 200 períodos
 sSlow = sma(close, slowPeriods)
+eSlow = ema(close, slowPeriods)
 
-// Plot de la MA de 200 períodos
-plot(sSlow, color=color.blue, linewidth=2, title="200 SMA")
+
+plot(eSlow, color = blue, linewidth=2, title="Slow EMA")
+
+//=========================================================================
 ```
