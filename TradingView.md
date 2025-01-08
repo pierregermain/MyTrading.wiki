@@ -48,7 +48,7 @@ plot(cross(eMid, eFast) ? eFast : na, style = cross, linewidth = 4, title="Fast-
 Indicator MA 200
 ```
 //
-// @author ghasrfakhri
+// @author PIERRE
 //
 study(title="Multi Indicators- MA 200",shorttitle="Multi Indicator Pierre", overlay=true)
 
@@ -61,4 +61,8 @@ eSlow = ema(close, slowPeriods)
 plot(eSlow, color = blue, linewidth=2, title="Slow EMA")
 
 //=========================================================================
+```
+
+
+
 ```
