@@ -66,3 +66,46 @@ plot(eSlow, color = blue, linewidth=2, title="Slow EMA")
 
 
 ```
+
+BB CON EMA 200
+```
+//@version=6
+indicator(shorttitle="BB with MA 200", title="Bollinger Bands with MA 200", overlay=true, timeframe="", timeframe_gaps=true)
+
+// Parámetros de las Bandas de Bollinger
+length = input.int(20, minval=1)
+maType = input.string("SMA", "Basis MA Type", options = ["SMA", "EMA", "SMMA (RMA)", "WMA", "VWMA"])
+src = input(close, title="Source")
+mult = input.float(2.0, minval=0.001, maxval=50, title="StdDev")
+
+// Función para calcular MA
+ma(source, length, _type) =>
+    switch _type
+        "SMA" => ta.sma(source, length)
+        "EMA" => ta.ema(source, length)
+        "SMMA (RMA)" => ta.rma(source, length)
+        "WMA" => ta.wma(source, length)
+        "VWMA" => ta.vwma(source, length)
+
+// Cálculo de las Bandas de Bollinger
+basis = ma(src, length, maType)
+dev = mult * ta.stdev(src, length)
+upper = basis + dev
+lower = basis - dev
+offset = input.int(0, "Offset", minval = -500, maxval = 500, display = display.data_window)
+
+// Plot de las Bandas de Bollinger
+plot(basis, "Basis", color=#2962FF, offset=offset)
+p1 = plot(upper, "Upper", color=#F23645, offset=offset)
+p2 = plot(lower, "Lower", color=#089981, offset=offset)
+fill(p1, p2, title="Background", color=color.rgb(33, 150, 243, 95))
+
+// Parámetros de la Media Móvil de 200
+slowPeriods = input.int(200, minval=1, title="Slow Periods")
+
+// Cálculo de SMA
+eSlow = ta.ema(close, slowPeriods)
+
+// Plot de la Media Móvil de 200
+plot(eSlow, color=color.blue, linewidth=2, title="200 EMA")
+```
