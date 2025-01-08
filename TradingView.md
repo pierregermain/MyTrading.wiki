@@ -65,7 +65,7 @@ plot(eSlow, color = blue, linewidth=2, title="Slow EMA")
 
 
 
-```
+
 
 BB CON EMA 200
 ```
