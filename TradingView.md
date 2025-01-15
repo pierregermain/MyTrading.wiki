@@ -1,7 +1,7 @@
-# BB CON EMA 200
+# BB CON MA
 ```
 //@version=6
-indicator(shorttitle="BB with MA 200", title="Bollinger Bands with MA 200", overlay=true, timeframe="", timeframe_gaps=true)
+indicator(shorttitle="BB with MA", title="Bollinger Bands with MA", overlay=true, timeframe="", timeframe_gaps=true)
 
 // Parámetros de las Bandas de Bollinger
 length = input.int(20, minval=1)
@@ -38,7 +38,7 @@ slowPeriods = input.int(200, minval=1, title="Slow Periods")
 eSlow = ta.ema(close, slowPeriods)
 
 // Plot de la Media Móvil de 200
-plot(eSlow, color=color.blue, linewidth=2, title="200 EMA")
+plot(eSlow, color=color.blue, linewidth=2, title="EMA")
 ```
 
 # Indicator MA 200
