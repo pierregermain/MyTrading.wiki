@@ -36,8 +36,8 @@ fill(p1, p2, title="Background", color=color.rgb(33, 150, 243, 98))
 
 // Parámetros de las Medias Móviles
 fastPeriods = input.int(52, minval=1, title="Fast Periods")
-medianPeriods = input.int(252, minval=1, title="Median Periods")
-slowPeriods = input.int(356, minval=1, title="Slow Periods")
+medianPeriods = input.int(260, minval=1, title="Median Periods")
+slowPeriods = input.int(468, minval=1, title="Slow Periods")
 
 
 // Cálculo de EMAs
