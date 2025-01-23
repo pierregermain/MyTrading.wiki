@@ -1,7 +1,10 @@
 # BB CON MA
 ```
+// This Pine Script™ code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/
+// © pwb2008
+
 //@version=6
-indicator(shorttitle="BB with MA", title="Bollinger Bands with MA", overlay=true, timeframe="", timeframe_gaps=true)
+indicator(shorttitle="BB with slow MA", title="Bollinger Bands with 2 MA", overlay=true, timeframe="", timeframe_gaps=true)
 
 // Parámetros de las Bandas de Bollinger
 length = input.int(20, minval=1)
@@ -26,20 +29,32 @@ lower = basis - dev
 offset = input.int(0, "Offset", minval = -500, maxval = 500, display = display.data_window)
 
 // Plot de las Bandas de Bollinger
-plot(basis, "Basis", color=#2962FF, offset=offset)
-p1 = plot(upper, "Upper", color=#F23645, offset=offset)
-p2 = plot(lower, "Lower", color=#089981, offset=offset)
-fill(p1, p2, title="Background", color=color.rgb(33, 150, 243, 95))
+plot(basis, "Basis", color=color.new(#2962FF, 100-10), offset=offset)
+p1 = plot(upper, "Upper", color=color.new(#00BCD4,100-20), offset=offset)
+p2 = plot(lower, "Lower", color=color.new(#00BCD4,100-20), offset=offset)
+fill(p1, p2, title="Background", color=color.rgb(33, 150, 243, 98))
 
-// Parámetros de la Media Móvil de 200
-slowPeriods = input.int(200, minval=1, title="Slow Periods")
+// Parámetros de las Medias Móviles
+fastPeriods = input.int(52, minval=1, title="Fast Periods")
+medianPeriods = input.int(252, minval=1, title="Median Periods")
+slowPeriods = input.int(356, minval=1, title="Slow Periods")
 
-// Cálculo de SMA
+
+// Cálculo de EMAs
+eFast = ta.ema(close, fastPeriods)
+eMedian = ta.ema(close, medianPeriods)
 eSlow = ta.ema(close, slowPeriods)
 
-// Plot de la Media Móvil de 200
-plot(eSlow, color=color.blue, linewidth=2, title="EMA")
+
+// Plot de las Medias Móviles
+plot(eFast, color=color.new(#673AB7, 100-30), linewidth=2, title="EMA fast")  
+plot(eMedian, color=color.new(#056656, 100-30), linewidth=2, title="EMA median") 
+plot(eSlow, color=color.new(#F57C00, 100-30), linewidth=3, title="EMA slow") 
 ```
+
+
+
+
 
 # Indicator MA 200
 ```
