@@ -6,6 +6,8 @@
 //@version=6
 indicator(shorttitle="BB with slow MA", title="Bollinger Bands with 2 MA", overlay=true, timeframe="", timeframe_gaps=true)
 
+// ----- Bollinger Bands -----
+
 // Parámetros de las Bandas de Bollinger
 length = input.int(20, minval=1)
 maType = input.string("SMA", "Basis MA Type", options = ["SMA", "EMA", "SMMA (RMA)", "WMA", "VWMA"])
@@ -30,27 +32,41 @@ offset = input.int(0, "Offset", minval = -500, maxval = 500, display = display.d
 
 // Plot de las Bandas de Bollinger
 plot(basis, "Basis", color=color.new(#2962FF, 100-10), offset=offset)
-p1 = plot(upper, "Upper", color=color.new(#00BCD4,100-20), offset=offset)
-p2 = plot(lower, "Lower", color=color.new(#00BCD4,100-20), offset=offset)
-fill(p1, p2, title="Background", color=color.rgb(33, 150, 243, 98))
+pl1 = plot(upper, "Upper", color=color.new(#00BCD4,100-20), offset=offset)
+pl2 = plot(lower, "Lower", color=color.new(#00BCD4,100-20), offset=offset)
+fill(pl1, pl2, title="Background", color=color.rgb(33, 150, 243, 98))
+
+// ----------------- EMAs ------------------
 
 // Parámetros de las Medias Móviles
-fastPeriods = input.int(52, minval=1, title="Fast Periods")
-medianPeriods = input.int(260, minval=1, title="Median Periods")
-slowPeriods = input.int(468, minval=1, title="Slow Periods")
+p1 = input.int(52, minval=1, title="Anual")
+p2 = input.int(104, minval=1, title="Bianual")
+p4 = input.int(208, minval=1, title="Cuatrienal")
+p6 = input.int(312, minval=1, title="Sextenial")
+p8 = input.int(416, minval=1, title="Octorrenial")
+p10 = input.int(520, minval=1, title="Decenal")
 
 
 // Cálculo de EMAs
-eFast = ta.ema(close, fastPeriods)
-eMedian = ta.ema(close, medianPeriods)
-eSlow = ta.ema(close, slowPeriods)
+e1 = ta.ema(close, p1)
+e2 = ta.ema(close, p2)
+e4 = ta.ema(close, p4)
+e6 = ta.ema(close, p6)
+e8 = ta.ema(close, p8)
+e10 = ta.ema(close, p10)
 
 
 // Plot de las Medias Móviles
-plot(eFast, color=color.new(#673AB7, 100-30), linewidth=2, title="EMA fast")  
-plot(eMedian, color=color.new(#673AB7, 100-30), linewidth=2, title="EMA median") 
-plot(eSlow, color=color.new(#673AB7, 100-30), linewidth=2, title="EMA slow") 
+plot(e1, color=color.new(#673AB7, 100-30), linewidth=2, title="Anual")  
+plot(e2, color=color.new(#673AB7, 100-30), linewidth=2, title="Bianual") 
+plot(e4, color=color.new(#673AB7, 100-30), linewidth=2, title="Cuatrienal") 
+plot(e6, color=color.new(#673AB7, 100-30), linewidth=2, title="Sextenial") 
+plot(e8, color=color.new(#673AB7, 100-30), linewidth=2, title="Octorrenial") 
+plot(e10, color=color.new(#673AB7, 100-30), linewidth=2, title="Decenal") 
 ```
+
+
+
 # Indicator MA 200
 ```
 //
