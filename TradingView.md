@@ -48,8 +48,8 @@ eSlow = ta.ema(close, slowPeriods)
 
 // Plot de las Medias Móviles
 plot(eFast, color=color.new(#673AB7, 100-30), linewidth=2, title="EMA fast")  
-plot(eMedian, color=color.new(#056656, 100-30), linewidth=2, title="EMA median") 
-plot(eSlow, color=color.new(#F57C00, 100-30), linewidth=3, title="EMA slow") 
+plot(eMedian, color=color.new(#673AB7, 100-30), linewidth=2, title="EMA median") 
+plot(eSlow, color=color.new(#673AB7, 100-30), linewidth=2, title="EMA slow") 
 ```
 
 
