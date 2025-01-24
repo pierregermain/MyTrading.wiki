@@ -57,12 +57,12 @@ e10 = ta.ema(close, p10)
 
 
 // Plot de las Medias Móviles
-plot(e1, color=color.new(#673AB7, 100-30), linewidth=2, title="Anual")  
-plot(e2, color=color.new(#673AB7, 100-30), linewidth=2, title="Bianual") 
-plot(e4, color=color.new(#673AB7, 100-30), linewidth=2, title="Cuatrienal") 
-plot(e6, color=color.new(#673AB7, 100-30), linewidth=2, title="Sextenial") 
-plot(e8, color=color.new(#673AB7, 100-30), linewidth=2, title="Octorrenial") 
-plot(e10, color=color.new(#673AB7, 100-30), linewidth=2, title="Decenal") 
+plot(e1, color=color.new(#E91E63, 10), linewidth=1, title="Anual")  
+plot(e2, color=color.new(#9C27B0, 10), linewidth=1, title="Bianual") 
+plot(e4, color=color.new(#673AB7, 10), linewidth=1, title="Cuatrienal") 
+plot(e6, color=color.new(#2962FF, 10), linewidth=1, title="Sextenial") 
+plot(e8, color=color.new(#089981, 10), linewidth=1, title="Octorrenial") 
+plot(e10, color=color.new(#FF9800, 10), linewidth=1, title="Decenal") 
 ```
 
 
