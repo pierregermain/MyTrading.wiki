@@ -39,12 +39,12 @@ fill(pl1, pl2, title="Background", color=color.rgb(33, 150, 243, 98))
 // ----------------- EMAs ------------------
 
 // Parámetros de las Medias Móviles
-p1 = input.int(52, minval=1, title="Anual")
-p2 = input.int(104, minval=1, title="Bianual")
-p4 = input.int(208, minval=1, title="Cuatrienal")
-p6 = input.int(312, minval=1, title="Sextenial")
-p8 = input.int(416, minval=1, title="Octorrenial")
-p10 = input.int(520, minval=1, title="Decenal")
+p1 = input.int(52, minval=1, title="Anual 52")
+p2 = input.int(104, minval=1, title="Bianual 104")
+p4 = input.int(208, minval=1, title="Cuatrienal 208")
+p6 = input.int(312, minval=1, title="Sextenial 312")
+p8 = input.int(416, minval=1, title="Octorrenial 416")
+p10 = input.int(520, minval=1, title="Decenal 520")
 
 
 // Cálculo de EMAs
