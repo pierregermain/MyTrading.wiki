@@ -1,4 +1,3 @@
-```
 // This Pine Script™ code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/
 // © pwb2008
 
@@ -38,7 +37,7 @@ fill(pl1, pl2, title="Background", color=color.rgb(33, 150, 243, 98))
 // ----------------- EMAs ------------------
 
 // Parámetros de las Medias Móviles
-p0 = input.int(6, minval=1, title="Semester 26")
+p0 = input.int(26, minval=1, title="Semester 26")
 p1 = input.int(52, minval=1, title="Anual 52")
 p2 = input.int(104, minval=1, title="Bianual 104")
 p3 = input.int(156, minval=1, title="Trienal 156")
@@ -62,13 +61,12 @@ e10 = ta.ema(close, p10)
 
 
 // Plot de las Medias Móviles
-plot(e0, color=color.new(#9C27B0, 10), linewidth=1, title="Semester")  
-plot(e1, color=color.new(#9C27B0, 10), linewidth=1, title="Anual")  
-plot(e2, color=color.new(#9C27B0, 10), linewidth=1, title="Bianual") 
+plot(e0, color=color.new(#e4b3c3e6, 10), linewidth=1, title="Semester")  
+plot(e1, color=color.new(#e4b3c3e6, 10), linewidth=1, title="Anual")  
+plot(e2, color=color.new(#e4b3c3e6, 10), linewidth=1, title="Bianual") 
 plot(e3, color=color.new(#673AB7, 10), linewidth=1, title="Trienal")  
 plot(e4, color=color.new(#673AB7, 10), linewidth=1, title="Cuatrienal") 
 plot(e5, color=color.new(#673AB7, 10), linewidth=1, title="Quinquenal")  
 plot(e6, color=color.new(#FF9800, 10), linewidth=1, title="Sextenial") 
 plot(e8, color=color.new(#FF9800, 10), linewidth=1, title="Octorrenial") 
 plot(e10, color=color.new(#FF9800, 10), linewidth=1, title="Decenal") 
-```
