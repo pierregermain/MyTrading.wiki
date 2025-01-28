@@ -30,9 +30,9 @@ lower = basis - dev
 offset = input.int(0, "Offset", minval = -500, maxval = 500, display = display.data_window)
 
 // Plot de las Bandas de Bollinger
-plot(basis, "Basis", color=color.new(#2962FF, 100-10), offset=offset)
-pl1 = plot(upper, "Upper", color=color.new(#00BCD4,100-20), offset=offset)
-pl2 = plot(lower, "Lower", color=color.new(#00BCD4,100-20), offset=offset)
+plot(basis, "Basis", color=color.new(#DBDBDB, 100-10), offset=offset)
+pl1 = plot(upper, "Upper", color=color.new(#DBDBDB-20), offset=offset)
+pl2 = plot(lower, "Lower", color=color.new(#DBDBDB-20), offset=offset)
 fill(pl1, pl2, title="Background", color=color.rgb(33, 150, 243, 98))
 
 // ----------------- EMAs ------------------
