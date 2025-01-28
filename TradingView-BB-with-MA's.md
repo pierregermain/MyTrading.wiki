@@ -1,3 +1,4 @@
+```
 // This Pine Script™ code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/
 // © pwb2008
 
@@ -70,3 +71,4 @@ plot(e5, color=color.new(#673AB7, 10), linewidth=1, title="Quinquenal")
 plot(e6, color=color.new(#FF9800, 10), linewidth=1, title="Sextenial") 
 plot(e8, color=color.new(#FF9800, 10), linewidth=1, title="Octorrenial") 
 plot(e10, color=color.new(#FF9800, 10), linewidth=1, title="Decenal") 
+```
