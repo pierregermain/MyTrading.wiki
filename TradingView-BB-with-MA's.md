@@ -33,7 +33,7 @@ offset = input.int(0, "Offset", minval = -500, maxval = 500, display = display.d
 plot(basis, "Basis", color=color.new(#DBDBDB, 0), offset=offset)
 pl1 = plot(upper, "Upper", color=color.new(#DBDBDB,0), offset=offset)
 pl2 = plot(lower, "Lower", color=color.new(#DBDBDB,0), offset=offset)
-fill(pl1, pl2, title="Background", color=color.rgb(33, 150, 243, 90))
+fill(pl1, pl2, title="Background", color=color.rgb(33, 150, 243, 60))
 
 // ----------------- EMAs ------------------
 
