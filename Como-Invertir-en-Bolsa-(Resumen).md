@@ -1,5 +1,4 @@
-# Cómo invertir en Bolsa a largo plazo partiendo de cero : Consigue la jubilación que te mereces con los DIVIDENDOS (Spanish Edition)
-Jiménez, Gregorio Hernández
+Titulo: Cómo invertir en Bolsa a largo plazo partiendo de cero : Consigue la jubilación que te mereces con los DIVIDENDOS (Spanish Edition) - Jiménez, Gregorio Hernández
 
 # 1.1 Qué son los índices bursátiles, cómo se calculan y qué suele obviarse al hablar de ellos
 
