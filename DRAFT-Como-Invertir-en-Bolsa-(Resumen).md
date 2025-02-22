@@ -235,6 +235,7 @@ El valor contable es solo una aproximación al valor real de la empresa. No siem
 Una empresa sólida que cotiza **por debajo de su valor contable** puede estar infravalorada y representar una oportunidad de inversión. Sin embargo, **no se debe invertir solo por este motivo**, sino considerar otros factores como la solidez y perspectivas de la empresa. Hay que ver bien porque esta siendo infravalorada la empresa. 
 
 Algunas empresas cotizan muy por encima de su valor contable (5x, 10x, 20x) y aún así siguen siendo una gran inversión. **El valor contable no es un criterio universal para todas las empresas**.  
+
 ---
 
 Si los balances reflejaran el valor real de los activos sería muy fácil detectar si una empresa esta sobre o infravalorada. Pero para hallar el valor real de los activos hay que saber estimar el valor real de sus fábricas, terrenos, etc. Pero saber todo esto esta fuera del alcance de un inversor medio.
