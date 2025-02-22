@@ -37,15 +37,15 @@
 - No vender solo porque la cotización **sube, baja o está lateral**.  
 
 ## 🔄 ¿Cuándo vender?  
-- La estrategia es **"Comprar y Mantener"**; vender puede hacer **perder grandes subidas**.  
+- La estrategia es **"Comprar y Mantener"**; vender puede hacernos **perder grandes subidas**.  
 - Si se quiere proteger capital sin vender, se pueden usar **opciones put**.  
 
 ## 📉 Previsión de caídas  
 - En lugar de vender acciones y pagar **impuestos**, es mejor cubrirse con **opciones put**.  
-- La **línea Avance/Descenso** puede ayudar a detectar **techos de mercado**.
+- La **línea Avance/Descenso** puede ayudar a detectar **techos de mercado**. TODO: Mas info al respecto
 
 
-## 🔄 3.9 Ventajas y desventajas de la rotación de empresas  
+## 🔄 Ventajas y desventajas de la rotación de empresas  
 - Si tienes **mucha experiencia**, puedes vender parcialmente valores sobrevalorados para comprar otros infravalorados.  
 - **Desventaja:** Cada venta con ganancias implica **impuestos** sobre el beneficio.  
 - **Ventaja:** Ayuda a **equilibrar la cartera** más rápidamente cuando un activo pesa demasiado en ella.  
@@ -54,24 +54,24 @@
 
 ---
 
-## 🏗️ 3.10 Cómo reorganizar una cartera de acciones y fondos  
-- Un error común es mantener indefinidamente empresas de **mala calidad**, esperando que se recuperen.  
+## 🏗️ Cómo reorganizar una cartera de acciones y fondos  
+- Un error común es mantener indefinidamente empresas de **mala calidad**, esperando que se recuperen. 📌 Ejemplo personal: Paypal. 
 - No hay una forma **perfecta** de situar los *stop-loss*, por lo que no conviene obsesionarse con ello.  
 - Si tienes una empresa de calidad, pero dudas sobre su valoración:  
-  - **Opciones:** Vender inmediatamente o colocar un *stop-loss*.  
+  - **Opción:** Vender inmediatamente o colocar un *stop-loss*.  
 - 🔗 [Foro de Bolsa e inversiones](http://www.invertirenbolsa.info/foro-inversiones)  
 
 ---
 
-## ❓ 3.12 ¿Qué podría hacer que esta estrategia dejara de funcionar?  
+## ❓ ¿Qué podría hacer que esta estrategia dejara de funcionar?  
 - **Eventos extremos:**  
   - **Guerras y crisis graves:** Históricamente, los inversores en bolsa han recuperado su **poder adquisitivo** más rápido.  
-  - **Hiperinflación:** El dinero pierde su valor casi por completo, pero activos como **acciones, inmuebles y tierras agrícolas** mantienen mejor su valor.  
+  - **Hiperinflación:** El dinero pierde su valor casi por completo, entonces activos como **acciones, inmuebles y tierras de cultivo** mantienen mejor su valor.  
   - **Devaluaciones monetarias:** Si el dinero es anulado o devaluado, no recupera su poder adquisitivo.  
 
 ---
 
-## 📉 3.15 La burbuja de Japón en los 80 y sus lecciones  
+## 📉 La burbuja de Japón en los 80 y sus lecciones  
 - **Lección clave:** Detectar una **burbuja irracional** y mantenerse al margen.  
 - Fueron los inversores de **largo plazo y análisis fundamental** quienes advirtieron la burbuja en Japón.  
 - **Conclusión:** Seguir los fundamentos y no dejarse llevar por la euforia.  
@@ -98,6 +98,7 @@
 
 ## 🚗 4.4 Automóviles  
 - Sector **cíclico y competitivo**.  
+- No apto sin experiencia.
 - **Recomendación:** Si en la cartera cada empresa pesa máx. **5%**, a automovilísticas darles un máx. del **2.5%**.  
 
 ## 🛣️ 4.5 Autopistas e infraestructuras  
@@ -105,10 +106,10 @@
 - La privatización de infraestructuras ayuda a **reducir gasto público** y mejora la rentabilidad.  
 
 ## 🏦 4.6 Bancos comerciales  
-- **Factores clave a vigilar:**  
-  - **Apalancamiento excesivo** aumenta el riesgo.  
+- **Factores clave a vigilar en un banco:**  
+  - **Apalancamiento excesivo** ya que aumenta el riesgo.  
   - **Sobrevaloración inmobiliaria** puede afectar su estabilidad.  
-- **Alta barrera de entrada**, lo que favorece a los bancos bien gestionados.  
+- La **alta barrera de entrada** favorece a los bancos bien gestionados.  
 
 ## 📈 4.7 Bancos de inversión  
 - **Alto riesgo y alta volatilidad.**  
@@ -120,7 +121,7 @@
 
 ## 🏗️ 4.9 Construcción  
 - **Históricamente rentable** en España, pero muy cíclico.  
-- **Estrategia:** Empresas constructoras han diversificado hacia infraestructuras más estables.  
+- **Estrategia:** Empresas constructoras que hayan diversificado hacia infraestructuras más estables.  
 
 ## 🛍️ 4.10 Consumo  
 - Similar a **alimentación**, con una gran estabilidad.  
@@ -136,7 +137,7 @@
 - No crecen rápido, pero ofrecen **ingresos predecibles**.  
 
 ## 💊 4.13 Farmacéuticas  
-- Consumo superior a necesidades reales.  
+- Hay un consumo superior a las necesidades reales por lo que no debería ser apto a largo plazo.
 - **Dependencia de patentes y regulaciones.**  
 
 ## 🔥 4.14 Gasistas  
@@ -146,7 +147,7 @@
 - Su desempeño depende de:  
   - **Empresas dentro del holding**.  
   - **Capacidades del gestor.**  
-- 📌 Ejemplo: Berkshire Hathaway (*BRK*).  
+- 📌 Ejemplo: Berkshire Hathaway (*BRK*). Entender en que invierten 
 
 ## 🏭 4.16 Industriales  
 - **Factores clave:**  
@@ -156,7 +157,7 @@
 - **Dos tipos:**  
   - **Patrimonialistas** (alquiler) → Más estables.  
   - **Promotoras** (construcción) → Más cíclicas y riesgosas.  
-- **Estrategia:** Evitar este sector salvo que haya claras infravaloraciones.  
+- **Estrategia:** Evitar este sector salvo que haya clara infravaloración.  
 
 ## 📰 4.18 Medios de comunicación  
 - Warren Buffett solía invertir en ellos, pero la **competencia online ha cambiado el sector**.  
@@ -172,7 +173,7 @@
 ## 🔒 4.21 Seguros  
 - **Factores clave:**  
   - Empresas que invierten en **renta fija** suelen ser más seguras.  
-  - Más estabilidad en aseguradoras **dirigidas a particulares**.  
+  - Más estabilidad en aseguradoras **dirigidas a particulares** ya que tienen muchos clientes y eso da estabilidad.  
 
 ## 💻 4.22 Tecnología  
 - **Sector más volátil y cambiante.**  
@@ -183,9 +184,11 @@
 - **Negocio estable** con ingresos recurrentes.  
 - Empresas de telecomunicaciones suelen ser **defensivas** en el mercado.  
 
+---
+🏛️ CAPÍTULO 5: CÓMO ELEGIR LAS EMPRESAS EN LAS QUE INVERTIR  
 
 ## 5.1 El negocio de la empresa y sus planes de futuro  
-Es fundamental entender el negocio de la empresa y conocer sus planes estratégicos. Estos planes suelen estar disponibles en la web de cada empresa y no pueden resumirse únicamente en números.  
+Es fundamental entender el negocio de la empresa y conocer sus planes estratégicos. Estos planes suelen estar disponibles en la web de cada empresa y no pueden resumirse únicamente en números. Idealmente tener 20 activos favoritos. 
 
 Al elegir empresas para invertir, se deben buscar aquellas que sean **sólidas y estables**, con un historial de rentabilidad y expectativas de crecimiento continuo. Se recomienda elaborar una lista de empresas atractivas sin importar su valoración actual; el momento de compra se decidirá más adelante.  
 
@@ -195,14 +198,14 @@ No todas las empresas presentan el mismo nivel de competencia. Negocios con **ba
 Es preferible buscar empresas con **altas barreras de entrada**, que dificulten la competencia y aseguren una posición dominante en el mercado.  
 
 ## 5.3 El efecto "espejo retrovisor", un error muy común que siempre hay que evitar  
-Analizar el pasado es importante, pero no garantiza conocer el futuro mediante una proyección mecánica de los datos históricos.  
+Analizar el pasado es importante, pero no garantiza conocer el futuro mediante una proyección mecánica de los datos históricos. Si esto fuese cierto invertir sería fácil.
 
-Para un análisis efectivo:  
-- Revisar la mayor cantidad de datos históricos posible.  
-- Comprender las razones detrás de los cambios en las cifras.  
-- Considerar las etapas de crecimiento de una empresa.  
-
-Se debe aprovechar la oportunidad de comprar empresas de calidad cuando el mercado las infravalora debido a problemas **temporales**. El miedo suele exagerarse en las cotizaciones, y quienes invierten en esos momentos son los que obtienen mayores beneficios.  
+Para aplicar la compra efectiva:  
+- Revisar la mayor cantidad de datos históricos posible. No sólo 5 a 10 años, sino muchos mas. Cuanto más mejor!  
+- Comprender las razones detrás de los cambios en las cifras y estimar si va a volver a pasar.
+- Entender que todas las empresas pasan por distintas etapas: Para crecer primero hay que invertir  
+- Lo importante es elegir empresas de calidad a un precio bueno cuando nadie las quiere. Ejemplo: Union Fenosa creó Soluziona y luego fue comprada por Indra. 
+- Se debe aprovechar la oportunidad de comprar empresas de calidad cuando el mercado las infravalora debido a problemas **temporales**. El miedo suele exagerarse en las cotizaciones, y quienes invierten en esos momentos son los que obtienen mayores beneficios.  
 
 Saber qué empresa lo hará mejor en el futuro es prácticamente imposible, pero **comprar cuando la mayoría ve el futuro negro reduce el riesgo**.  
 
