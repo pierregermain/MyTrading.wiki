@@ -216,16 +216,18 @@ Es recomendable aprender a analizar correctamente el tipo de empresas en las que
 
 ## 5.5 Los "números" de una empresa  
 Las empresas presentan su situación financiera a través de dos documentos clave:  
-1. **Balance**: Muestra la situación financiera en un momento determinado.  
-2. **Cuenta de resultados**: Refleja el rendimiento de la empresa durante un período.  
+1. 📊 **Balance**: Muestra la situación financiera en un momento determinado. (Balance Sheet). Es la "Foto".
+2. 📈 **Cuenta de resultados**: Refleja el rendimiento de la empresa durante un período. (Income Statement aka Profit and Loss Statement aka P&L). El el "Video".
 
-Estos documentos son públicos y accesibles para cualquier inversor. La inversión en bolsa tiene una combinación de **ciencia, arte y psicología**.  
+Estos documentos son públicos y accesibles para cualquier inversor. La inversión en bolsa tiene una combinación de **ciencia, arte y mucha psicología**.  
+
+Siempre elegir el *balance consolidato*
 
 ### 5.5.1 El balance  
 El balance muestra **lo que tiene y lo que debe la empresa**:  
 - **Activo**: Todo lo que posee la empresa con valor.  
 - **Pasivo**: Todo lo que debe la empresa.  
-- **Patrimonio neto**: Diferencia entre activo y pasivo, es decir, el dinero de los accionistas.  
+- **Patrimonio neto**: Diferencia entre activo y pasivo: es el dinero de los accionistas.  
 
 #### 📌 Valor contable por acción (Book Value Per Share)  
 El valor contable es solo una aproximación al valor real de la empresa. No siempre refleja el verdadero valor de los activos, ya que estos pueden tener un precio de mercado diferente.  
