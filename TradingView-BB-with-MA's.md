@@ -1,9 +1,9 @@
 ```
-// This Pine Script™ code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/
+/ This Pine Script™ code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/
 // © pwb2008
 
 //@version=6
-indicator(shorttitle="BB with slow MA", title="Bollinger Bands with 2 MA", overlay=true, timeframe="", timeframe_gaps=true)
+indicator(shorttitle="BB", title="Bollinger Bands with 2 MA", overlay=true, timeframe="", timeframe_gaps=true)
 
 // ----- Bollinger Bands -----
 
@@ -56,10 +56,10 @@ e10 = ta.ema(close, p10)
 
 
 // Plot de las Medias Móviles
-plot(e1, color=color.new(#E91E63, 10), linewidth=1, title="Anual")  
-plot(e2, color=color.new(#9C27B0, 10), linewidth=1, title="Bianual") 
-plot(e4, color=color.new(#673AB7, 10), linewidth=1, title="Cuatrienal") 
-plot(e6, color=color.new(#2962FF, 10), linewidth=1, title="Sextenial") 
-plot(e8, color=color.new(#089981, 10), linewidth=1, title="Octorrenial") 
-plot(e10, color=color.new(#FF9800, 10), linewidth=1, title="Decenal") 
+plot(e1, color=color.new(#E91E63, 10), linewidth=1, title="52")  
+plot(e2, color=color.new(#9C27B0, 10), linewidth=1, title="104") 
+plot(e4, color=color.new(#673AB7, 10), linewidth=1, title="208") 
+plot(e6, color=color.new(#2962FF, 10), linewidth=1, title="312") 
+plot(e8, color=color.new(#089981, 10), linewidth=1, title="416") 
+plot(e10, color=color.new(#FF9800, 10), linewidth=1, title="520") 
 ```
