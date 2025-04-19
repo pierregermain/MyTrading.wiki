@@ -304,3 +304,62 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
       - La nueva fábrica tiene el **mismo valor en el balance**, pero **genera beneficios futuros**.
       - Esos beneficios futuros se usarán para pagar dividendos o **aumentar los activos**, incrementando el valor de la empresa.
 
+### 5.5.4 💸 Estado de flujos de efectivo 
+
+- Existe un **tercer documento financiero** además del balance y la cuenta de resultados:  
+  el **estado de flujos de efectivo**.
+
+- Puede consultarse en organismos como la **CNMV** (España) o la **SEC** (EE.UU.).
+
+- El estado de flujos de efectivo se divide en tres partes:
+  - **Flujos de explotación** (cash-flow de explotación)
+  - **Flujos de inversión** (cash-flow de inversión)
+  - **Flujos de financiación** (cash-flow de financiación)
+
+---
+
+#### 🏭 Cash-flow de explotación
+
+- Refleja el **dinero que entra y sale realmente** por la actividad ordinaria de la empresa.
+- A diferencia de la cuenta de resultados (que usa el **criterio de devengo**), el estado de flujos usa el **criterio de caja**:
+  - **Devengo**: los ingresos y gastos se contabilizan cuando se **comprometen**, no cuando se pagan o cobran.
+  - **Caja**: se registran cuando el **dinero realmente se mueve**.
+
+> Ejemplo: una compra realizada en diciembre de 2012 pero pagada en enero de 2013:
+> - El **devengo** lo registra en 2012 (cuenta de resultados).
+> - El **cash-flow** lo registra en 2013 (estado de flujos de efectivo).
+
+- El resultado neto **no es igual** al cash-flow, por utilizar criterios distintos.
+
+- Si una empresa tiene un **cash-flow de explotación temporalmente bajo**, puede ser una **buena oportunidad de compra** si el resto de sus fundamentales siguen sólidos.
+
+---
+
+#### 🛠️ Cash-flow de inversión
+
+- Refleja las operaciones relacionadas con **compra o venta de activos** (como fábricas, maquinaria, inversiones).
+- Una empresa **no puede mantener indefinidamente** un cash-flow de inversión positivo (lo normal es que invierta para crecer).
+
+---
+
+#### 💰 Cash-flow de financiación
+
+- Muestra el dinero que entra o sale por:
+  - Emisión o devolución de deuda
+  - Emisión o recompra de acciones
+  - Pago de dividendos
+
+- Interpretación:
+  - **Positivo**: la empresa ha **aumentado su deuda o su liquidez** (ha recibido dinero).
+  - **Negativo**: la empresa ha **reducido su deuda o su liquidez** (ha devuelto dinero).
+
+> Ejemplo:
+> - Si la empresa recibe un préstamo → **entra dinero** → cash-flow positivo.  
+> - Si devuelve un préstamo → **sale dinero** → cash-flow negativo.
+
+- En general:
+  - **Cash-flow de financiación positivo**: empresa se está **endeudando**.  
+  - **Cash-flow de financiación negativo**: empresa está **devolviendo deuda**.
+
+
+
