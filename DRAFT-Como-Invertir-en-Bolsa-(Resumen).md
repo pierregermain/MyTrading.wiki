@@ -271,4 +271,36 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 - **Resultado neto**:  
   - Es lo que **finalmente queda a los accionistas**.
 
+### 5.5.3 🔄 Relación entre el balance y la cuenta de resultados
+
+- El balance de una empresa y su cuenta de resultados están totalmente relacionados.
+
+- En una situación ideal:
+  - El **balance hace aumentar los beneficios**.
+  - Los **beneficios aumentan el balance**, de forma indefinida.
+  - Esto conlleva un **aumento continuo del valor de la empresa**.
+
+- En el caso contrario:
+  - Si hay **pérdidas** en la cuenta de resultados, la empresa deberá afrontarlas:
+    - Aumentando su **deuda** (aumentando el pasivo), o
+    - Vendiendo activos (fábricas, terrenos, filiales, etc.).
+  - Esto disminuye el **patrimonio neto** y, por tanto, el valor de la empresa.
+
+- La interrelación entre el balance y la cuenta de resultados es **continua y constante**.
+  - Es importante distinguir **qué pertenece al balance** y **qué a la cuenta de resultados**.
+
+- Ejemplo práctico:
+  - El **valor de un local** estará incluido en el **balance**.
+  - Pero los **ingresos y gastos asociados al local** (alquiler, impuestos, comunidad, etc.) estarán en la **cuenta de resultados**.
+
+- Reorganización de activos:
+  - Una forma de aumentar el valor de una empresa es **reorganizar sus activos**.
+  - Ejemplo:
+    - Una empresa tiene en el balance:
+      - Una **fábrica de tornillos** (activa).
+      - Un **edificio de oficinas en desuso** (pasivo en cuanto a rendimiento).
+    - Si **vende el edificio** y con ese dinero **construye una nueva fábrica**:
+      - El edificio tenía un **efecto negativo** en la cuenta de resultados (sin ingresos, con gastos).
+      - La nueva fábrica tiene el **mismo valor en el balance**, pero **genera beneficios futuros**.
+      - Esos beneficios futuros se usarán para pagar dividendos o **aumentar los activos**, incrementando el valor de la empresa.
 
