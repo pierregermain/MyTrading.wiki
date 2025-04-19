@@ -244,9 +244,31 @@ Hay que entender que hay una diferencia entre el valor contable de los activos d
 
 Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas que aporten más dinero**.  
 
-### 5.5.2 La cuenta de resultados  
-El **beneficio neto** es lo que queda para los accionistas después de restar todos los gastos de la empresa a sus ingresos.  
+### 5.5.2 🧾 La cuenta de resultados
 
-Un factor crítico: **los gastos fijos son el verdadero riesgo en tiempos difíciles**. Las empresas con menores gastos fijos tienen mayor capacidad para sobrevivir en crisis, ya que pueden adaptarse mejor a la disminución de ingresos.  
+- **Beneficio neto**:  
+  Es lo que les queda a los accionistas después de restar a los ingresos de la empresa todos los gastos del período.
+
+- **Gastos fijos vs variables**:  
+  - Cuanto menores sean los gastos fijos, mayor es la capacidad de una empresa para sobrevivir en malos tiempos.  
+  - Lo que realmente daña a las empresas en momentos difíciles son los **gastos fijos**, no los variables.
+
+- **Depreciaciones y amortizaciones**:  
+  - Los bienes físicos se deprecian según plazos definidos por la normativa contable, que varía según el país.  
+  - Las **amortizaciones** son como las depreciaciones, pero aplicadas a **activos intangibles** (marcas, patentes, I+D, etc.).  
+  - Amortizar y depreciar es lo mismo en esencia, sólo cambia el nombre según el tipo de activo.  
+  - **No suponen salida de dinero real** para la empresa.  
+  - Ayudan a reducir el beneficio neto declarado y por tanto **pagar menos impuestos**.
+
+- **Resultado financiero**:  
+  - Generalmente es negativo, ya que la mayoría de las empresas tienen deuda.  
+  - En algunos casos, como **Mercadona**, puede ser positivo.
+
+- **Beneficio antes de impuestos (BAI)**:  
+  - Se calcula restando todos los gastos a los ingresos.  
+  - Sobre el BAI se calcula el **Impuesto de Sociedades**.
+
+- **Resultado neto**:  
+  - Es lo que **finalmente queda a los accionistas**.
 
 
