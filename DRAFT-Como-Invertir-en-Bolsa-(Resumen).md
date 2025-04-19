@@ -361,5 +361,23 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
   - **Cash-flow de financiación positivo**: empresa se está **endeudando**.  
   - **Cash-flow de financiación negativo**: empresa está **devolviendo deuda**.
 
+## 5.6 📊 Ratios básicos al analizar una empresa
+
+- El número de **ratios y variables** que se pueden calcular con los datos del balance y la cuenta de resultados es **prácticamente infinito**.
+
+- Hay que evitar el **exceso de información**:
+  - Lo importante no es la **cantidad**, sino la **calidad** de la información.
+
+- Aquí se presentan los **ratios más importantes** para esta estrategia de inversión (de largo plazo).
+
+- Todos estos datos:
+  - Están disponibles de forma **gratuita** en las webs de cada empresa, y también en la **CNMV**, **SEC**, etc.
+  - Se pueden **calcular fácilmente**.
+
+- Recurso útil:
+  - La base de datos de [Invertirenbolsa.info](https://www.invertirenbolsa.info/historico_dividendos.htm) ofrece análisis de resultados de muchas empresas, tanto **españolas como extranjeras**.
+
+> 💡 Nota: En mi categoría **Flow** puedo incorporar estos datos clave para el seguimiento de empresas.
+
 
 
