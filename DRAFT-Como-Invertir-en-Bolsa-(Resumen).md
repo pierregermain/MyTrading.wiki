@@ -416,4 +416,36 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 - Se recomienda buscar **pay-outs superiores al 30%** (Significa que al menos el 30% del beneficio de la empresa debe estar siendo repartido en forma de dividendos).
 - Una empresa cuyo dividendo crece por debajo de la inflación **empobrece al accionista** con el tiempo.
 
+#### Tipos de dividendos
 
+- Dividendos ordinarios
+  - Son los más importantes.
+  - Provienen del beneficio recurrente de la empresa.
+  - Para que la inversión sea realmente rentable, deben crecer más que la inflación.
+
+- Dividendos únicos vs. a cuenta
+ - Dividendo único: se paga todo en un solo pago anual.
+ - Dividendos a cuenta: pagos parciales anticipados durante el año.
+ - Dividendo complementario: el último pago del año, después de los anticipos.
+
+- Dividendos extraordinarios
+ - Pagos no recurrentes por hechos excepcionales (venta de activos, resultados extraordinarios, etc.).
+ - No deben considerarse parte del dividendo sostenible o habitual.
+
+- Prima de asistencia
+ - Algunas empresas pagan una pequeña cantidad a los accionistas que asisten a las juntas.
+ - No es exactamente un dividendo, pero se considera una forma de remuneración al accionista.
+
+- Devolución de prima de emisión
+ - No es un dividendo propiamente dicho.
+ - Es otra forma de retribuir al accionista sin tributar como dividendo en algunos contextos fiscales (en España ha sido más ventajoso fiscalmente en ciertos casos).
+
+#### Dividendos pagados en acciones
+
+- Si provienen de una ampliación de capital:
+ - No suponen una verdadera retribución al accionista.
+ - No hay salida de dinero desde la empresa.
+ - El número de acciones aumenta, pero el valor total de la empresa no cambia.
+ - Se diluye el valor por acción: el pastel es el mismo, pero repartido en más trozos.
+
+TODO: LEER Note - Page 283 · Location 3861
