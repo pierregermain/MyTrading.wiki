@@ -379,5 +379,41 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 
 > 💡 Nota: En mi categoría **Flow** puedo incorporar estos datos clave para el seguimiento de empresas.
 
+### 5.6.1 Capitalización bursátil
+- Se calcula multiplicando el **número de acciones** por el **precio de cotización**.
+- Representa **cuánto costaría comprar la empresa entera**.
+
+### 5.6.2 Beneficio neto y Beneficio por acción (BPA)
+- El **BPA** es más representativo que el beneficio neto total.
+- BPA = Beneficio neto / Número de acciones
+- El número de acciones puede variar, y eso afecta al BPA.
+- Es el dato más citado en noticias y análisis.
+-> Yo lo que uso es el BPA100 que para mi es el beneficio por 100 USD invertidos.
+
+### 5.6.3 PER (Price to Earnings Ratio)
+- PER = Cotización / BPA = Capitalización / Beneficio neto
+- Útil para empresas **sólidas y estables**, no para chicharros o cíclicas.
+- Un **PER más bajo suele ser mejor**, pero depende de:
+  - **Crecimiento esperado del BPA**
+  - **Tipos de interés**
+- En empresas sólidas:
+  - PER entre **8 y 15** suele ser razonable para comprar.
+  - Evitar PER >15 salvo en contextos excepcionales de gran crecimiento o estabilidad.
+- El PER debe ir acompañado del año correspondiente (PER 2024, PER 2025…).
+- **El mercado fija el PER por emociones y datos objetivos.**
+- Las **mejores oportunidades** suelen aparecer cuando hay miedo (crisis, caída de beneficios temporales).
+- El análisis técnico puede ayudar a **mejorar el precio de entrada** (ej. PER 8 vs PER 7).
+- Nunca comprar una empresa cara solo porque el análisis técnico lo sugiera.
+- **Empresas cíclicas**: el PER se comporta al revés (PER bajo = momento alto del ciclo).
+
+### 5.6.4 Dividendo y Rentabilidad por dividendo (RPD)
+- Rentabilidad por dividendo = (Dividendo / Cotización) × 100
+- **Ejemplo**: dividendo 1€, cotización 50€ → RPD = 2%
+- Importante:
+  - **Rentabilidad inicial** es útil, pero lo **crucial es el crecimiento del dividendo**.
+  - El crecimiento del dividendo marca la diferencia a largo plazo.
+- El precio de entrada es clave, pero el crecimiento de la empresa **es aún más importante**.
+- Se recomienda buscar **pay-outs superiores al 30%** (Significa que al menos el 30% del beneficio de la empresa debe estar siendo repartido en forma de dividendos).
+- Una empresa cuyo dividendo crece por debajo de la inflación **empobrece al accionista** con el tiempo.
 
 
