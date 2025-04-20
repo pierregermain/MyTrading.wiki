@@ -461,9 +461,9 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 #### Dividendos pagados en acciones
 
 - Si provienen de una ampliación de capital:
- - No suponen una verdadera retribución al accionista.
- - No hay salida de dinero desde la empresa.
- - El número de acciones aumenta, pero el valor total de la empresa no cambia.
- - Se diluye el valor por acción: el pastel es el mismo, pero repartido en más trozos.
+  - No suponen una verdadera retribución al accionista.
+  - No hay salida de dinero desde la empresa.
+  - El número de acciones aumenta, pero el valor total de la empresa no cambia.
+  - Se diluye el valor por acción: el pastel es el mismo, pero repartido en más trozos.
 
 TODO: LEER Note - Page 283 · Location 3861
