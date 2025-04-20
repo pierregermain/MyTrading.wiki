@@ -697,5 +697,69 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 
 - ⏳ Con el tiempo, la **realidad objetiva** de la empresa se impone, y las **sobrevaloraciones** o **infravaloraciones** acaban **corrigiéndose**.
 
+## 5.13 Qué implicaciones tienen las fusiones de empresas y cómo actuar ante ellas 🤝
+
+- En una fusión, lo más común es que los **accionistas de la empresa comprada** (empresa B) sean quienes **más se beneficien**.
+- Por el contrario, los accionistas de la **empresa compradora** (empresa A) tienden a recibir **menos beneficios** tras la operación.
+
+## 5.14 Rentabilidad a largo plazo de las empresas gestionadas por sus principales accionistas 👨‍💼📈
+
+- Las empresas **gestionadas por sus principales accionistas** tienden a obtener **mejores resultados a largo plazo**.
+- Esto se debe a que estos directivos/accionistas suelen tener un mayor enfoque en la **gestión del negocio a largo plazo**.
+- ⚠️ **Pero cuidado:** no es una regla que se cumpla **siempre**, hay excepciones.
+
+## 5.15 Consideraciones sobre las empresas filiales en el largo plazo 🏢🔍
+
+- A pesar de que muchas **empresas filiales** pueden ser excelentes negocios, hay que tener cierta **precaución**.
+- Por eso, puede ser razonable **darles un peso inferior** dentro de una cartera de largo plazo, especialmente si su dependencia respecto a la empresa matriz es alta.
+- Ejemplos: LinkedIn de Microsoft, Zara de Inditex, etc.
+
+## 5.16 Qué son los resultados proforma y para qué sirven 🧾
+
+- Los **resultados proforma** son **simulaciones** que muestran cómo habrían sido los resultados de una empresa si **ciertos eventos o ajustes** no hubieran ocurrido (por ejemplo, adquisiciones, venta de activos, reestructuraciones, etc.).
+- 🔍 A veces son **muy útiles** para entender el desempeño real del negocio y hacer comparaciones más justas.
+- ⚠️ Pero otras veces se usan para **maquillar resultados reales** y **ocultar debilidades** del negocio.
+
+## 5.17 Qué son las trampas de valor y las trampas de crecimiento ⚠️📉📈
+
+- 🪤 **Trampas de valor**: Ocurren cuando una acción **parece barata** por sus múltiplos (PER bajo, por ejemplo), pero en realidad no lo está porque el negocio **está deteriorándose** o tiene problemas ocultos.  
+  - Resultado: lo que parecía una ganga, **no lo era**.
+
+- 🪤 **Trampas de crecimiento**: Son **más frecuentes** que las trampas de valor.
+  - Suceden cuando una empresa crece rápidamente, pero ese crecimiento **no es sostenible**, o se hace con **riesgos excesivos**, destruyendo valor a largo plazo.
+  - Es peligroso que los directivos **quieran correr demasiado** sin consolidar el crecimiento.
+
+- 💸 **Dividendo como señal**: La política de dividendos **revela mucho** sobre la salud y filosofía de la empresa. Una empresa que reparte dividendos sostenibles suele ser más fiable.
+
+📌 **Nota clave**: Las trampas de crecimiento son más comunes que las trampas de valor.
 
 
+### 5.18 Valoraciones de empresas por descuento de flujos 💸
+
+- El método de **descuento de flujos** puede ser muy útil, pero requiere:
+  - Mucha **experiencia en valoración de empresas**.
+  - Conocer en profundidad el **negocio específico** de la empresa.
+
+- Hay que tomar **tres decisiones críticas**:
+  1. 📈 **Crecimiento esperado** para los próximos años del flujo elegido (puede ser beneficio por acción, dividendo, cash-flow libre, etc.).
+  2. ♾️ **Crecimiento a perpetuidad** (`g`).
+  3. 🧮 **Tasa de descuento** que vamos a utilizar (`K`).
+
+#### 📊 Fórmula del Valor de la Acción:
+
+```
+Valor de la acción = 
+(Flujo del año 1 / (1 + K)) + 
+(Flujo del año 2 / (1 + K)^2) + 
+(Flujo del año 3 / (1 + K)^3) + 
+(Flujo del año 4 / (1 + K)^4) + 
+((Flujo del año 5 + Valor residual) / (1 + K)^5)
+```
+
+#### 🏁 Fórmula del Valor Residual:
+
+```
+Valor residual = (Flujo del año 5 × (1 + g)) / (K - g)
+```
+
+ - ⚠️ Todas las estimaciones son **muy sensibles**: pequeños errores pueden generar grandes desviaciones en la valoración final.
