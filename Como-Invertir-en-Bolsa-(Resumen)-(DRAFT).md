@@ -508,3 +508,27 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 - **Autocartera + ampliación**: puede aumentar tu parte de la empresa sin que hagas nada.
 - **Dividendos raros**: a veces reparten acciones de otras empresas como regalo.
 
+### 5.6.5 Ingresos: ¿Siempre es bueno que suban?  📈
+
+- A veces, en periodos cortos, que suban los ingresos **no es buena señal**.
+- **En general**, es positivo que los ingresos suban con el tiempo.
+- Es normal que bajen durante una **crisis**.
+- Hay que evitar empresas que, en épocas normales, tengan ingresos iguales o menores que hace años.
+- Si los ingresos **no crecen durante muchos años**, será difícil que la empresa aumente beneficios.
+- Esto la hace poco atractiva para invertir a **largo plazo**.
+
+### 5.6.6 EBITDA y EBIT 📊
+
+- **EBITDA** significa **Beneficio Antes de Intereses, Impuestos, Depreciaciones y Amortizaciones**.
+- Muestra si una empresa gana dinero con su actividad principal (ej. vender ropa), **sin tener en cuenta cargas externas** como intereses o depreciaciones.
+- El **EBITDA** es una **aproximación al flujo de caja** de la empresa, pero no es lo mismo que el flujo de caja real.
+- Se basa en el **criterio de devengo**, lo que significa que registra las compras en el ejercicio cuando se realizan, no cuando se paga.
+- El EBITDA es útil para **comparar empresas** dentro del mismo sector.
+
+- **Advertencia**: Según Warren Buffett y Charlie Munger, **nunca se debe usar** el EBITDA de forma aislada.
+- **EBIT** es similar al EBITDA, pero solo **elimina los intereses** e **impuestos**. 
+  - **EBIT** = Beneficio Antes de Intereses e Impuestos. 
+
+
+
+
