@@ -1,15 +1,22 @@
-# 📘 Cómo invertir en Bolsa a largo plazo partiendo de cero  
+# 📘 Cómo invertir en Bolsa a largo plazo partiendo de cero 
+ 
 **Autor:** Gregorio Hernández Jiménez  
 
-## 📊 Índices bursátiles y su importancia  
+# CAPÍTULO 1: LA BOLSA ES UNA BUENA INVERSIÓN
+
+## 1.1 Los Índices bursátiles y su importancia 📊
 - Los índices totales ("Total Return") incluyen **dividendos**, lo que da una visión más realista del rendimiento.  
 - Comparar índices sin considerar los dividendos puede llevar a **conclusiones erróneas**.  
 
-## 🎯 Estrategia de inversión  
+## 1.2 La Estrategia de inversión 🎯  
 - La inversión en bolsa es **a largo plazo** y requiere paciencia.  
 - Es mejor **comprar empresas en momentos de caída** si se cree en su valor.  
 - El **análisis fundamental** es clave para determinar si una empresa está barata o cara.  
 - El **análisis técnico** solo sirve como herramienta secundaria para afinar el punto de entrada.  
+
+# CAPÍTULO 2: TENER UNA ESTRATEGIA ES IMPRESCINDIBLE
+
+# CAPÍTULO 3: ESTRATEGIA PROPUESTA
 
 ## 💰 Importancia del dividendo  
 - Las empresas más rentables a largo plazo suelen **repartir dividendos** regularmente.  
@@ -78,7 +85,8 @@
 
 ---
 
-# 🏛️ CAPÍTULO 4: CÓMO ELEGIR LOS SECTORES EN LOS QUE INVERTIR  
+# CAPÍTULO 4: CÓMO ELEGIR LOS SECTORES EN LOS QUE INVERTIR  
+
 - **Cada empresa es única** y debe analizarse individualmente.  
 - 🔗 [Histórico de dividendos](https://www.invertirenbolsa.info/historico_dividendos.htm)  
 
@@ -127,77 +135,79 @@
 - Similar a **alimentación**, con una gran estabilidad.  
 - **Marcas fuertes** tienen ventaja sobre distribuidores.  
 
-## 🏬 4.11 Distribución  
+##  4.11 Distribución  🏬
 - **Ventaja competitiva:** Rotación rápida de productos y gestión de caja.  
 - Empresas como **Mercadona** generan ingresos antes de pagar a proveedores, lo que mejora su rentabilidad.  
 - **Estrategia:** Identificar a los **líderes de cada sector**.  
 
-## ⚡ 4.12 Eléctricas  
+##  4.12 Eléctricas  ⚡
 - **Negocio seguro y constante.**  
 - No crecen rápido, pero ofrecen **ingresos predecibles**.  
 
-## 💊 4.13 Farmacéuticas  
+## 4.13 Farmacéuticas  💊 
 - Hay un consumo superior a las necesidades reales por lo que no debería ser apto a largo plazo.
 - **Dependencia de patentes y regulaciones.**  
 
-## 🔥 4.14 Gasistas  
+## 4.14 Gasistas  🔥 
 - **Riesgo mayor que eléctricas**, pero aún adecuadas para el largo plazo.  
 
-## 🏢 4.15 Holdings  
+## 4.15 Holdings 🏢  
 - Su desempeño depende de:  
   - **Empresas dentro del holding**.  
   - **Capacidades del gestor.**  
 - 📌 Ejemplo: Berkshire Hathaway (*BRK*). Entender en que invierten 
 
-## 🏭 4.16 Industriales  
+## 4.16 Industriales   🏭
 - **Factores clave:**  
   - Empresas con **ingresos recurrentes** (ej. mantenimiento de ascensores) son más estables.  
 
-## 🏠 4.17 Inmobiliarias  
+## 4.17 Inmobiliarias  🏠 
 - **Dos tipos:**  
   - **Patrimonialistas** (alquiler) → Más estables.  
   - **Promotoras** (construcción) → Más cíclicas y riesgosas.  
 - **Estrategia:** Evitar este sector salvo que haya clara infravaloración.  
 
-## 📰 4.18 Medios de comunicación  
+## 4.18 Medios de comunicación  📰 
 - Warren Buffett solía invertir en ellos, pero la **competencia online ha cambiado el sector**.  
 - Actualmente, es un sector con **muchos riesgos**.  
 
-## 🛢️ 4.19 Petroleras  
+## 4.19 Petroleras  🛢️ 
 - Difícil predecir el **futuro del petróleo**.  
 - **Estrategia:** Solo invertir cuando estén claramente **infravaloradas**.  
 
-## 🧪 4.20 Químicas  
+## 4.20 Químicas  🧪 
 - Sector inestable y **poco adecuado** para inversión a largo plazo.  
 
-## 🔒 4.21 Seguros  
+## 4.21 Seguros 🔒   
 - **Factores clave:**  
   - Empresas que invierten en **renta fija** suelen ser más seguras.  
   - Más estabilidad en aseguradoras **dirigidas a particulares** ya que tienen muchos clientes y eso da estabilidad.  
 
-## 💻 4.22 Tecnología  
+## 4.22 Tecnología 💻  
 - **Sector más volátil y cambiante.**  
 - **Alta rentabilidad potencial, pero con alto riesgo.**  
 - Es el sector donde **se puede ganar o perder más dinero en menos tiempo.**  
 
-## 📡 4.23 Telecomunicaciones  
+## 4.23 Telecomunicaciones  📡 
 - **Negocio estable** con ingresos recurrentes.  
 - Empresas de telecomunicaciones suelen ser **defensivas** en el mercado.  
 
----
 🏛️ CAPÍTULO 5: CÓMO ELEGIR LAS EMPRESAS EN LAS QUE INVERTIR  
 
 ## 5.1 El negocio de la empresa y sus planes de futuro  
+
 Es fundamental entender el negocio de la empresa y conocer sus planes estratégicos. Estos planes suelen estar disponibles en la web de cada empresa y no pueden resumirse únicamente en números. Idealmente tener 20 activos favoritos. 
 
 Al elegir empresas para invertir, se deben buscar aquellas que sean **sólidas y estables**, con un historial de rentabilidad y expectativas de crecimiento continuo. Se recomienda elaborar una lista de empresas atractivas sin importar su valoración actual; el momento de compra se decidirá más adelante.  
 
 ## 5.2 Las barreras de entrada, un concepto absolutamente fundamental  
+
 No todas las empresas presentan el mismo nivel de competencia. Negocios con **bajas barreras de entrada**, como tiendas de souvenirs o gestorías, pueden atraer muchos competidores, lo que las hace menos interesantes para invertir.  
 
 Es preferible buscar empresas con **altas barreras de entrada**, que dificulten la competencia y aseguren una posición dominante en el mercado.  
 
 ## 5.3 El efecto "espejo retrovisor", un error muy común que siempre hay que evitar  
+
 Analizar el pasado es importante, pero no garantiza conocer el futuro mediante una proyección mecánica de los datos históricos. Si esto fuese cierto invertir sería fácil.
 
 Para aplicar la compra efectiva:  
@@ -210,26 +220,30 @@ Para aplicar la compra efectiva:
 Saber qué empresa lo hará mejor en el futuro es prácticamente imposible, pero **comprar cuando la mayoría ve el futuro negro reduce el riesgo**.  
 
 ## 5.4 No hay una única forma de analizar empresas  
+
 El análisis debe adaptarse al tipo de empresa y a la estrategia de inversión. Cada sector tiene particularidades que deben considerarse al evaluar una empresa.  
 
 Es recomendable aprender a analizar correctamente el tipo de empresas en las que se desea invertir.  
 
 ## 5.5 Los "números" de una empresa  
+
 Las empresas presentan su situación financiera a través de dos documentos clave:  
-1. 📊 **Balance**: Muestra la situación financiera en un momento determinado. (Balance Sheet). Es la "Foto".
-2. 📈 **Cuenta de resultados**: Refleja el rendimiento de la empresa durante un período. (Income Statement aka Profit and Loss Statement aka P&L). El el "Video".
+1. **Balance** 📊: Muestra la situación financiera en un momento determinado. (Balance Sheet). Es la "Foto".
+2. **Cuenta de resultados** 📈: Refleja el rendimiento de la empresa durante un período. (Income Statement aka Profit and Loss Statement aka P&L). El el "Video".
 
 Estos documentos son públicos y accesibles para cualquier inversor. La inversión en bolsa tiene una combinación de **ciencia, arte y mucha psicología**.  
 
 Siempre elegir el *balance consolidato*
 
 ### 5.5.1 El balance  
+
 El balance muestra **lo que tiene y lo que debe la empresa**:  
 - **Activo**: Todo lo que posee la empresa con valor.  
 - **Pasivo**: Todo lo que debe la empresa.  
 - **Patrimonio neto**: Diferencia entre activo y pasivo: es el dinero de los accionistas.  
 
 #### 📌 Valor contable por acción (Book Value Per Share)  
+
 El valor contable es solo una aproximación al valor real de la empresa. No siempre refleja el verdadero valor de los activos, ya que estos pueden tener un precio de mercado diferente.  
 
 Una empresa sólida que cotiza **por debajo de su valor contable** puede estar infravalorada y representar una oportunidad de inversión. Sin embargo, **no se debe invertir solo por este motivo**, sino considerar otros factores como la solidez y perspectivas de la empresa. Hay que ver bien porque esta siendo infravalorada la empresa. 
@@ -244,7 +258,7 @@ Hay que entender que hay una diferencia entre el valor contable de los activos d
 
 Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas que aporten más dinero**.  
 
-### 5.5.2 🧾 La cuenta de resultados
+### 5.5.2 La cuenta de resultados 🧾 
 
 - **Beneficio neto**:  
   Es lo que les queda a los accionistas después de restar a los ingresos de la empresa todos los gastos del período.
@@ -271,7 +285,7 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 - **Resultado neto**:  
   - Es lo que **finalmente queda a los accionistas**.
 
-### 5.5.3 🔄 Relación entre el balance y la cuenta de resultados
+### 5.5.3 Relación entre el balance y la cuenta de resultados 🔄 
 
 - El balance de una empresa y su cuenta de resultados están totalmente relacionados.
 
@@ -304,7 +318,7 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
       - La nueva fábrica tiene el **mismo valor en el balance**, pero **genera beneficios futuros**.
       - Esos beneficios futuros se usarán para pagar dividendos o **aumentar los activos**, incrementando el valor de la empresa.
 
-### 5.5.4 💸 Estado de flujos de efectivo 
+### 5.5.4 Estado de flujos de efectivo 💸 
 
 - Existe un **tercer documento financiero** además del balance y la cuenta de resultados:  
   el **estado de flujos de efectivo**.
@@ -318,7 +332,7 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 
 ---
 
-#### 🏭 Cash-flow de explotación
+#### Cash-flow de explotación 🏭 
 
 - Refleja el **dinero que entra y sale realmente** por la actividad ordinaria de la empresa.
 - A diferencia de la cuenta de resultados (que usa el **criterio de devengo**), el estado de flujos usa el **criterio de caja**:
@@ -335,14 +349,14 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 
 ---
 
-#### 🛠️ Cash-flow de inversión
+#### Cash-flow de inversión 🛠️ 
 
 - Refleja las operaciones relacionadas con **compra o venta de activos** (como fábricas, maquinaria, inversiones).
 - Una empresa **no puede mantener indefinidamente** un cash-flow de inversión positivo (lo normal es que invierta para crecer).
 
 ---
 
-#### 💰 Cash-flow de financiación
+#### Cash-flow de financiación 💰 
 
 - Muestra el dinero que entra o sale por:
   - Emisión o devolución de deuda
@@ -361,7 +375,7 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
   - **Cash-flow de financiación positivo**: empresa se está **endeudando**.  
   - **Cash-flow de financiación negativo**: empresa está **devolviendo deuda**.
 
-## 5.6 📊 Ratios básicos al analizar una empresa
+## 5.6 Ratios básicos al analizar una empresa 📊 
 
 - El número de **ratios y variables** que se pueden calcular con los datos del balance y la cuenta de resultados es **prácticamente infinito**.
 
@@ -380,10 +394,12 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 > 💡 Nota: En mi categoría **Flow** puedo incorporar estos datos clave para el seguimiento de empresas.
 
 ### 5.6.1 Capitalización bursátil
+
 - Se calcula multiplicando el **número de acciones** por el **precio de cotización**.
 - Representa **cuánto costaría comprar la empresa entera**.
 
 ### 5.6.2 Beneficio neto y Beneficio por acción (BPA)
+
 - El **BPA** es más representativo que el beneficio neto total.
 - BPA = Beneficio neto / Número de acciones
 - El número de acciones puede variar, y eso afecta al BPA.
@@ -391,6 +407,7 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 -> Yo lo que uso es el BPA100 que para mi es el beneficio por 100 USD invertidos.
 
 ### 5.6.3 PER (Price to Earnings Ratio)
+
 - PER = Cotización / BPA = Capitalización / Beneficio neto
 - Útil para empresas **sólidas y estables**, no para chicharros o cíclicas.
 - Un **PER más bajo suele ser mejor**, pero depende de:
@@ -407,6 +424,7 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 - **Empresas cíclicas**: el PER se comporta al revés (PER bajo = momento alto del ciclo).
 
 ### 5.6.4 Dividendo y Rentabilidad por dividendo (RPD)
+
 - Rentabilidad por dividendo = (Dividendo / Cotización) × 100
 - **Ejemplo**: dividendo 1€, cotización 50€ → RPD = 2%
 - Importante:
