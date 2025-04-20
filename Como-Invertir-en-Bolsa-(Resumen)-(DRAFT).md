@@ -570,6 +570,8 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 ### 5.6.12 Beneficios ordinarios y extraordinarios
  - sólo deben tenerse en cuenta los beneficios ordinarios.
 
+## 5.7 RATIOS ESPECIFICOS DE CADA SECTOR
+
 ### 🛣️ 5.7.1 Autopistas e infraestructuras 🚗
 
 - Cuando la **concesión** está madura, se convierte en una gran generadora de **liquidez**.
