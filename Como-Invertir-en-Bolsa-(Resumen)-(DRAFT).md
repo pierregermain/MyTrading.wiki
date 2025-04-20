@@ -529,6 +529,34 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 - **EBIT** es similar al EBITDA, pero solo **elimina los intereses** e **impuestos**. 
   - **EBIT** = Beneficio Antes de Intereses e Impuestos. 
 
+### 5.6.7 Márgenes EBITDA / Ventas y EBIT / Ventas 📊 
 
+- Si una empresa está **reduciendo su margen** mientras las demás en su sector **lo aumentan**, es importante **investigar el motivo** antes de invertir.
+  - Si no se sabe la razón, **es mejor no invertir** en esa empresa.
+- Es recomendable **elegir empresas más eficientes** que sus competidores, que tengan un **margen EBITDA/Ventas superior** al del resto de su sector.
+
+### 5.6.8 EV / EBITDA 📊📉
+
+- **EV** es **Enterprise Value (Valor de Empresa)**, que se calcula sumando la **deuda** de la empresa a su **capitalización bursátil**. Esto nos da el precio que el mercado asigna a los activos de la empresa en ese momento.
+- A pesar de que el **EV/EBITDA** puede ser útil, la **prioridad** debe darse al **PER** (Precio sobre ganancias) y a la **rentabilidad por dividendo**.
+- En empresas como las que buscamos en esta estrategia, la **valoración** debe hacerse principalmente por **PER** y **rentabilidad por dividendo**, y en segundo plano por el **EV / EBITDA**.
+
+### 5.6.9 Deuda y exceso de liquidez 💰
+
+- Tener deuda no es malo en sí mismo, lo malo es tener **“demasiada” deuda**.
+- Las **empresas grandes** deben cantidades de dinero muy elevadas, lo que importa es la **capacidad de la empresa para devolver**, o no, la deuda que tiene.
+- Para empresas sólidas con beneficios estables y crecientes, se considera que el límite de lo aconsejable es tener un **ratio deuda neta / EBITDA de 3 veces**.
+- Si nuestra empresa tiene, entre muchas otras cosas, una **fábrica de galletas** y la vende para pagar la deuda, ya no tendremos deuda, pero a partir de ese momento esa fábrica ya no nos dará ni más ingresos ni más beneficios, porque ya no es nuestra. Habremos resuelto el problema de la deuda, pero el **tamaño de la empresa** se habrá reducido, y su **potencial de generar beneficios en el futuro** también lo habrá hecho. 
+  - Ejemplo: LM145 y FeHa9: Nos dejó comprar otra casa, pero dicha casa no nos da beneficios.
+- **Recortar el dividendo de forma temporal** en el presente supone **dividendos mucho mayores en el futuro**.
+- Hay que ver qué **activos vende**, a qué precio lo hace y cuál es el **motivo de esa venta**.
+- Algunas empresas en lugar de tener deuda lo que tienen es **liquidez de sobra**.
+- Debemos calcular la **liquidez por acción** que tiene la empresa.
+
+### 5.6.10 Valor contable 💡
+
+- Lo más importante para el inversor es el **valor contable por acción**, igual que sucede con el **beneficio total** de una empresa y su **beneficio por acción**.
+- En el **patrimonio neto** de una empresa grande, si tiene una filial, esta se incluye por el importe total. Sin embargo, en el patrimonio neto atribuido a la sociedad dominante se restan las partes que no le corresponden, reflejando mejor la realidad de lo que posee la empresa grande.
+- ==Lo más importante del **valor contable** para el inversor medio es buscar empresas que tengan **perspectivas de aumentar sus beneficios** en el futuro y **coticen por debajo de su valor contable**, porque probablemente estén **infravaloradas**.==
 
 
