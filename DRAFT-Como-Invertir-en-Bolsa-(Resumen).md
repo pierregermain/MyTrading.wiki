@@ -1,4 +1,4 @@
-# 📘 Cómo invertir en Bolsa a largo plazo partiendo de cero 
+# Cómo invertir en Bolsa a largo plazo partiendo de cero 📘
  
 **Autor:** Gregorio Hernández Jiménez  
 
