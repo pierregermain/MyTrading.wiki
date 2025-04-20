@@ -572,7 +572,7 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 
 ## 5.7 RATIOS ESPECIFICOS DE CADA SECTOR
 
-### 🛣️ 5.7.1 Autopistas e infraestructuras 🚗
+### 5.7.1 Autopistas e infraestructuras 🛣️
 
 - Cuando la **concesión** está madura, se convierte en una gran generadora de **liquidez**.
 - Las **autopistas** son uno de los **negocios de menor riesgo** que existen, además de entregar **altos dividendos** a sus accionistas.
@@ -580,6 +580,122 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
   - **Intensidad Media Diaria (IMD)** del tráfico.
 - El **crecimiento del beneficio por acción (BPA)** y de los **dividendos** de una empresa concesionaria dependerá del crecimiento de la **IMD** y de las **tarifas**, sin olvidar el **coste de su deuda**.
 
+### 5.7.2 Bancos comerciales 🏦 
+
+- Un banco se crea inicialmente con el dinero de los accionistas, pero para ser eficiente en la economía, no sólo presta el dinero de sus accionistas, sino también el de las personas que depositan sus ahorros en cuentas corrientes, depósitos a plazo fijo, etc.
+- El negocio de los bancos es **apalancado**: utilizan el dinero de los accionistas y el de los ahorradores para otorgar créditos.
+
+- 1. **Ratio créditos / depósitos**: Es una medida importante para medir la situación de apalancamiento de un banco. Un ratio superior al 150% indica un riesgo excesivo. 
+  - El rango saludable es entre **90% y 125%**.
+
+- 2. **Ratio créditos / fondos propios**: Un valor cercano a 10 es bajo riesgo, mientras que 15 o más indica un alto riesgo.
+
+- Es clave analizar ambos ratios para entender el nivel de apalancamiento de un banco.
+
+- Los **problemas de los bancos** pueden ser de **liquidez** o **solvencia**. Si no pueden obtener dinero por las vías tradicionales, pueden recurrir a los bancos centrales.
+- Es crucial vigilar el **apalancamiento**, porque una subida de beneficios asociada a un aumento de los ratios de apalancamiento hasta zonas peligrosas no es una subida saludable.
+
+### 5.7.3 Constructoras 🏗️
+
+- Cuando una constructora comunica una **cartera de obras** de 10 meses, está asegurando trabajo para los próximos 10 meses. 
+- Esto es clave para medir la estabilidad de su flujo de ingresos.
+
+###  5.7.4 Distribuidoras (moda, supermercados, etc) 🛍️
+
+- La **evolución de los resultados en tiendas comparables** es crucial, ya que refleja el crecimiento que tendría la cadena si dejara de abrir nuevas tiendas.
+- El **ratio de ventas por metro cuadrado** es otro indicador importante a la hora de analizar estas empresas.
+- Es importante fijarse en **tiendas comparables**, ya que esto proporciona una imagen más precisa del rendimiento sin la influencia de nuevas aperturas.
+- Muchas empresas del sector han tenido problemas por intentar **crecer demasiado rápido**.
+- Valorar este tipo de empresas durante una **expansión rápida** puede ser complicado, ya que el crecimiento acelerado podría no ser sostenible.
+
+### 5.7.5 Eléctricas ⚡
+
+- Las **barreras de entrada** en las fases de **generación** y **comercialización** son relativamente bajas, lo que hace que este sector sea competitivo.
+- **Hidraulicidad** es un factor clave: el nivel de lluvias afecta directamente el rendimiento de las centrales hidroeléctricas, ya que si un año hay mucha lluvia, pueden generar más energía con menor coste de combustibles fósiles (carbón, gas, fuel).
+- Las **centrales hidroeléctricas** son costosas de construir, pero una vez operativas, su "combustible" (agua) es gratuito, lo que hace que las eléctricas con esta infraestructura puedan tener un **beneficio superior** durante años de buen clima.
+
+### 5.7.6 Holding 🏢 
+
+- Un **holding** es similar a un fondo de inversión, pero su **gestión** es mucho más activa.
+- Los **descuentos** en las participaciones de un holding pueden ser entre **20% y 40%** respecto al precio de mercado. Este descuento representa una oportunidad para adquirir activos a un precio más bajo que su valor real.
+- Valorar un holding es **relativamente fácil** en teoría, pero la **gestión** y la capacidad del equipo gestor son factores cruciales.
+- La principal razón para invertir en un holding es la creencia de que el **equipo gestor** será capaz de generar una **rentabilidad superior** al mercado.
+
+### 5.7.7 Petroleras y gasistas 🛢️ 
+
+- El negocio petrolero se divide en **cuatro fases**:
+  - **Exploración**: búsqueda de nuevos yacimientos.
+  - **Producción**: extracción del petróleo o gas.
+  - **Refino**: transformación del crudo en productos utilizables.
+  - **Marketing**: comercialización de productos refinados.
+- Las dos primeras fases son conocidas como **Upstream**, y las dos últimas son **Downstream**.
+- Las **petroleras integradas** tienen presencia equilibrada en las cuatro fases.
+- Las **reservas** de petróleo son clave para la valoración de una petrolera. Son la cantidad de petróleo que aún puede ser extraída de los yacimientos de la empresa.
+- Los **barriles equivalentes por día (bepd)** y la calidad del petróleo son importantes para determinar la producción diaria de la empresa.
+- Es importante seguir la **evolución de las reservas** y la **producción** para evaluar el potencial de crecimiento de la empresa.
+
+### 5.7.8 Seguros 💼
+
+- La principal fuente de ingresos de las **empresas de seguros** son las **primas de los seguros** que venden a sus clientes.
+- Estas primas están incluidas en la cifra de **ingresos** publicada por las aseguradoras.
+
+## 5.8 Las ampliaciones de capital y su impacto en el patrimonio de los inversores 💼
+
+- Las **ampliaciones de capital** suelen ser un **motivo de preocupación** para los inversores en lugar de un motivo de alegría. Esto se debe a que una ampliación de capital implica que la empresa emite más acciones, lo que diluye el valor de las acciones existentes y puede reducir la participación de los accionistas actuales.
+
+- Los **gestores** de las empresas tienen como objetivo principal aumentar la rentabilidad para los accionistas, no simplemente aumentar el tamaño de la empresa a costa de **reducir la rentabilidad** de los accionistas existentes. Una ampliación de capital debe tener un propósito claro, como financiar un proyecto que genere una rentabilidad superior a la dilución causada por la emisión de nuevas acciones.
+
+### 5.9 Las amortizaciones de autocartera, una de las mejores formas de aumentar la riqueza de los accionistas 📈
+
+- **Autocartera (Buybacks)**: La compra de acciones propias por parte de la empresa, cuando se hace en cantidades relativamente importantes durante una bajada fuerte de la cotización, es vista como una **señal positiva**. Esto indica que la empresa confía en su propio valor y considera sus acciones infravaloradas.
+
+- Las **variaciones pequeñas** en la autocartera no son relevantes. Sin embargo, cuando estas compras son **considerables**, es una señal de confianza por parte de la empresa en su valor.
+
+- **Conocimiento del valor**: Normalmente, los que mejor conocen el valor de una empresa son sus **directivos**. Por lo tanto, las compras de acciones propias por parte de la empresa suelen ser una señal positiva de que los directivos creen que las acciones están infravaloradas.
+
+- Estas compras suelen realizarse **a lo largo de varias semanas** o incluso meses, lo que demuestra un enfoque gradual y bien pensado.
+
+- **Amortizar autocartera**: Desde la perspectiva de un accionista a largo plazo, amortizar autocartera es una de las **mejores opciones**. Ayuda a aumentar el valor de las acciones restantes y, por ende, la riqueza de los accionistas.
+
+- Un ejemplo de una empresa que implementó correctamente la compra de acciones para amortización de autocartera fue la **tabaquera hispano-francesa Altadis**.
+
+### 5.10 Qué son los tipos de cambio constantes y para qué sirven 💱
+
+- El concepto de **tipos de cambio constantes** es utilizado por empresas que tienen negocios en diferentes divisas para presentar sus resultados de manera coherente y comparable a lo largo del tiempo.
+
+- Este concepto se aplica cuando una empresa, como en el ejemplo de un **negocio en Brasil**, puede tener un rendimiento muy bueno en términos locales, pero al convertir esas cifras a **euros**, los resultados pueden parecer peores debido a las fluctuaciones en el tipo de cambio.
+
+- Los **tipos de cambio constantes** se utilizan para neutralizar ese efecto. De forma coloquial, se puede entender como "si este año las divisas se cambiaran igual que el año pasado", eliminando así el impacto de las variaciones en el tipo de cambio y permitiendo una comparación más precisa de los resultados.
+
+### 5.11 Cuál es la utilidad de los informes de los analistas y de sus precios objetivo 📊
+
+- Los **informes de los analistas** y sus **precios objetivo** son muy útiles por varias razones:
+
+  - La **utilidad principal** de estos informes no está en su **exactitud**, sino en la **tendencia** que muestran sobre el futuro de la empresa y del sector.
+
+  - También es interesante **ver cómo** los analistas llegaron a estas cifras, ya sea si fueron **prudentes**, **optimistas** o si hay alguna suposición clave en sus estimaciones.
+
+  - Estos informes deben tomarse **como un dato más** y no como la única fuente de verdad.
+
+  - Además, **ofrecen una visión general del sector** en el que la empresa opera, lo que ayuda a poner en contexto los datos de la compañía.
+
+  - **Conocer los planes futuros** de la empresa, cómo planean **aumentar sus beneficios** en los próximos años, es fundamental para valorar la sostenibilidad de las proyecciones.
+
+  - Aunque el **precio objetivo** de una empresa puede ser útil, **para un inversor a largo plazo**, esta es quizás la parte menos importante de los informes.
+
+  - Generalmente, estos informes **se facilitan de forma gratuita** a los clientes de los bancos o instituciones que realizan el análisis.
+
+### 5.12 Es vital e imprescindible diferenciar “bajo” de “barato” y “alto” de “caro” ⚖️
+
+- **Alto** y **bajo** se refieren únicamente a la **cotización actual** de una empresa y su relación con cotizaciones pasadas, no al **valor real** de la empresa.
+
+- Puede ocurrir que una **empresa haya subido mucho**, pero si sus **beneficios** han subido aún más, puede estar **más barata** de lo que estaba antes de la última subida.
+
+- Lo **realmente importante** es determinar si una empresa está **cara o barata**. Para esto, se debe analizar su **balance** y **cuenta de resultados**.
+
+- Importante: Un inversor de **largo plazo** debe tener una mentalidad similar a la de las **salidas a Bolsa**. Primero, debe valorar la empresa y estimar si está **cara o barata** utilizando **análisis fundamental**, sin considerar sus cotizaciones pasadas. Una vez determinada la **valoración barata**, puede tener en cuenta si la cotización está **alta o baja** y usar **análisis técnico** u otras herramientas para determinar el **momento adecuado** para entrar y ajustar el precio de compra.
+
+- ⏳ Con el tiempo, la **realidad objetiva** de la empresa se impone, y las **sobrevaloraciones** o **infravaloraciones** acaban **corrigiéndose**.
 
 
 
