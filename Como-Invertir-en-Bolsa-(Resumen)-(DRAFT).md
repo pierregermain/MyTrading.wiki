@@ -734,7 +734,7 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 📌 **Nota clave**: Las trampas de crecimiento son más comunes que las trampas de valor.
 
 
-### 5.18 Valoraciones de empresas por descuento de flujos 💸
+## 5.18 Valoraciones de empresas por descuento de flujos 💸
 
 - El método de **descuento de flujos** puede ser muy útil, pero requiere:
   - Mucha **experiencia en valoración de empresas**.
@@ -763,3 +763,194 @@ Valor residual = (Flujo del año 5 × (1 + g)) / (K - g)
 ```
 
  - ⚠️ Todas las estimaciones son **muy sensibles**: pequeños errores pueden generar grandes desviaciones en la valoración final.
+
+## 5.19 Ordenándolo todo un poco 📝
+
+Resumen de lo visto hasta ahora para que sirva como guía práctica:
+
+1. **Perspectivas de la empresa**: 
+   - Evaluar si tiene **buenas perspectivas** y **barreras de entrada importantes**.
+
+2. **Análisis macroeconómico**:
+   - Revisar las **perspectivas de futuro** y la **política de dividendos** de la empresa.
+   - Considerar su **deuda**.
+
+3. **Ratios importantes**:
+   - **PER** (Precio sobre beneficio) y **rentabilidad por dividendo** de la empresa.
+   - **Evolución histórica** del **BPA** (beneficio por acción) y del **dividendo**.
+   - Observar los **ratios generales** (ingresos, EBITDA, valor contable, cash-flows, ROE, ROCE, etc.) y los específicos de cada sector.
+   - Lo importante es ver la **evolución a largo plazo** de todos los ratios.
+
+4. **Valoración general**:
+   - Formarse una **idea general** sobre el **valor aproximado de la empresa** y los **riesgos** que tiene en este momento.
+
+5. **Oportunidades futuras**:
+   - **Estar preparado** porque, tarde o temprano, aparecerán buenas oportunidades, ya sea en esta empresa o en otras.
+
+### Ejemplos de indicadores clave:
+
+- **Autopistas**: 
+  - **Intensidad Media Diaria (IMD)** del tráfico.
+  - **Tarifas** proporcionadas por la empresa.
+
+- **Bancos comerciales**:
+  - **Créditos / Depósitos**: Lo prudente es que esté entre el **90%** y el **125%**.
+
+# CAPÍTULO 6. ALGUNAS CONSIDERACIONES ADICIONALES SOBRE CÓMO ELEGIR EL MOMENTO DE COMPRAR
+
+## 6.1 ¿Es posible comprar en mínimos?
+- **Diversificación temporal**: Es una buena estrategia para entrar en Bolsa. Evitar concentrar compras en un corto período de tiempo por prudencia.
+- **Mejores momentos para comprar**: Estadísticamente, los mejores momentos son cuando la Bolsa cae con fuerza, ya que al comprar más barato, el riesgo disminuye.
+
+## 6.2 Cómo promediar a la baja
+- **Promediar a la baja**: Si la liquidez lo permite, una técnica es hacer compras en varias fases en lugar de una única compra.
+- **Compra inicial**: Suele ser más pequeña que las siguientes.
+
+## 6.3 Qué hacer con la liquidez hasta que encontremos una buena oportunidad de compra
+- **Disponibilidad inmediata**: Es crucial que el dinero esté disponible de inmediato.
+- **Alternativa**: FIAMM (Fondos de Inversión en Letras del Tesoro a corto plazo) pueden ser útiles, pero pueden tardar 1-2 días en disponer del dinero.
+
+## 6.4 Cómo reinvertir los dividendos en la compra de más acciones
+- **Reinvertir los dividendos**: Es una forma de aprovechar los beneficios generados.
+
+## 6.5 Hay que diferenciar claramente entre riesgo y peligro
+- **Riesgo vs. Peligro**: Es importante diferenciar entre un riesgo controlado y un peligro. Invertir en empresas con pérdidas, mucha deuda y sin un plan claro es peligroso.
+- **Prudencia**: Nunca olvidar la prudencia y el sentido común en las decisiones de inversión.
+
+## 6.6 El PER y la rentabilidad por dividendo dependen del crecimiento futuro de cada empresa
+- **PER**: Es útil, pero no se debe aplicar a todas las empresas. Un PER bajo y una alta rentabilidad por dividendo son positivos, pero hay que considerar el crecimiento futuro.
+- **Ejemplo**: Una empresa con un PER de 12 o 14 podría ser más barata que otra con un PER de 10 si su crecimiento es superior.
+
+## 6.7 Las OPV no suelen ser buenos momentos de compra
+- **OPV**: El vendedor busca obtener el máximo precio posible, no regalar acciones. No es recomendable comprar en estos momentos.
+
+## 6.8 La situación macroeconómica y cómo adaptar nuestra psicología
+- **Psicología adecuada**: Es más fácil prepararse psicológicamente para los momentos clave que hacer predicciones exactas sobre el futuro económico.
+- **La Bolsa y las cifras macroeconómicas**: La Bolsa tiende a adelantarse a las cifras macroeconómicas, tanto en los máximos como en los mínimos.
+
+## 6.9 Influencia de los tipos de interés en la valoración de las empresas
+- **Renta fija vs. Renta variable**: Los tipos de interés afectan la Bolsa. Es preferible que los tipos bajen, pero no excesivamente, ya que puede crear desequilibrios.
+
+## 6.10 Si está totalmente seguro de que va a suceder algo, sea muy prudente
+- **Errores comunes**: Evitar concentrar demasiado patrimonio en una única oportunidad, incluso si se cree que es muy barata.
+- **Prudencia y sentido común**: Siempre mantener un enfoque prudente.
+
+## 6.11 ¿Hay algún momento en que no deba comprar?
+- **Cuando el PER es superior a 15** y las **rentabilidades por dividendo son inferiores al 3%**, esto puede indicar que el mercado está sobrevalorado.
+
+# CAPÍTULO 7: POLÉMICAS DEL MUNDO DE LA BOLSA
+
+## ¿Análisis fundamental o técnico?
+- **Compatibilidad**: Ambos análisis son totalmente compatibles. 
+- **Análisis fundamental**: Es imprescindible para el largo plazo. Ayuda a decidir qué comprar.
+- **Análisis técnico**: Es opcional, pero útil para precisar el momento de compra, especialmente en plazos cortos, como en el caso de decidir si comprar a 5,00 euros o 4,60 euros.
+
+## ¿Son las pequeñas empresas más rentables que las grandes?
+- **Pequeñas empresas**: Las pequeñas empresas pueden ser rentables, pero muchas desaparecen con el tiempo.
+- **Crecimiento**: En EE. UU. algunas empresas pequeñas llegan a ser grandes, pero esto no se ha dado en la Bolsa española.
+
+## Contradicciones entre recomendaciones
+- **Estrategia de inversión**: Es importante observar la estrategia del recomendante para comprender sus recomendaciones.
+
+## ¿Tienen explicación los movimientos de corto plazo?
+- **Movimientos del mercado**: Los movimientos diarios son causados por millones de factores, y no pueden ser explicados fácilmente por un solo evento.
+
+## ¿Influyen los datos fundamentales de las empresas y de la economía en los movimientos a corto plazo?
+- **Importancia a largo plazo**: Los datos fundamentales son importantes a largo plazo, pero a corto plazo los movimientos técnicos pueden crear oportunidades de infravaloración (y sobrevaloración) que los inversores de largo plazo pueden aprovechar.
+
+## En qué consiste el descuento del dividendo en el momento del pago y qué implicaciones tiene para la inversión
+- **Dividendo creciente**: Cuando se compra una empresa que reparte dividendos de forma creciente, se obtiene una renta estable que probablemente crecerá por encima de la inflación con el tiempo.
+
+## ¿Es útil la Beta para seleccionar acciones?
+- **Beta**: En algunas estrategias de trading de corto plazo puede ser útil, pero requiere un seguimiento constante.
+
+## ¿Es correcto comprar cuando suben las acciones?
+- **Comprar en caídas**: En la inversión a largo plazo, es preferible comprar cuando las acciones han caído, especialmente en empresas sólidas con buenas perspectivas futuras.
+
+## ¿Son eficientes los mercados?
+- **Mercados no eficientes**: Los mercados no siempre son eficientes, y pueden presentar oportunidades en momentos de desequilibrio.
+
+## ¿Está el inversor particular en desventaja respecto a los grandes inversores?
+- **Ventajas del inversor particular**: A largo plazo, el inversor particular tiene ventajas sobre los grandes inversores, ya que puede comprar empresas sólidas y no verse afectado por las caídas temporales del mercado.
+
+## Los rumores suelen ser información malintencionada
+- **Rumores**: Los rumores generalmente son malintencionados y buscan beneficiar al que los origina. Seguirlos es una estrategia perdedora.
+
+## El tiempo no arregla una mala inversión
+- **Mala inversión**: El tiempo no soluciona una mala inversión. Es fundamental tomar decisiones de inversión fundamentadas y no esperar que la situación mejore por sí sola.
+
+## Los bajistas son buenos para los inversores de largo plazo
+- **Bajistas**: Los bajistas exageran las caídas, creando oportunidades para los inversores de largo plazo, quienes deben aprovechar estos momentos para comprar más acciones.
+
+## ¿Es importante el dividendo para todo el mundo que invierte en Bolsa?
+- **Dividendo**: Para la estrategia de largo plazo propuesta en el libro, el dividendo es crucial, pero para muchos inversores, especialmente los que operan a corto plazo, el dividendo tiene poca o ninguna importancia.
+
+## Las modas en los ratios
+- **Ratios**: Ningún ratio es perfecto, por lo que es importante utilizar varios en combinación para obtener una visión más completa de una inversión.
+
+# CAPÍTULO 8: CUESTIONES GENERALES
+
+## 8.1 Cómo se forma el precio de las acciones, y cómo se crean los suelos y techos de mercado
+
+- **Suelos de mercado**: Cuando la Bolsa baja, cada vez quedan menos inversores dispuestos a vender, lo que crea una oportunidad para los inversores con dinero líquido, que entran cuando el miedo disminuye.
+- **Inversores emocionales vs. racionales**: Los inversores emocionales suelen ser más numerosos y tienden a vender impulsivamente, lo que lleva a caídas de precios. Sin embargo, cuando ya no quedan más acciones para vender, los precios dejan de caer.
+- **Estrategia**: El mercado llega al suelo cuando todos los inversores emocionales han vendido, y el precio ya no puede bajar más. A partir de ahí, los precios empiezan a subir, especialmente cuando una mala noticia o la necesidad de liquidez provoca una venta, lo que genera más oportunidades de compra a la baja.
+
+### 8.2 Qué son las OPAs y cómo actuar ante ellas
+
+- **OPAs**: Las Ofertas Públicas de Adquisición (OPA) suelen ocurrir cuando un comprador ofrece un precio para adquirir una empresa. En algunos casos, si el precio no es suficientemente atractivo, la cotización de la empresa puede caer por debajo del precio de la OPA.
+- **Estrategia**: En ocasiones, puede no tener sentido no acudir a la OPA si se prevé que el precio caerá por debajo de la oferta. Las empresas que están en proceso de OPA suelen tener una revalorización inferior a la media del mercado.
+
+### 8.3 Cómo aprovechar las ineficiencias de las ecuaciones de canje en las fusiones de empresas
+
+- **Ineficiencias**: En las fusiones de empresas, las ecuaciones de canje (cómo se intercambian las acciones) pueden generar ineficiencias que los inversores astutos pueden aprovechar, comprando las acciones a precios inferiores a su valor real tras la fusión.
+
+### 8.4 Es peligroso seguir los movimientos de los grandes inversores
+
+- Existen varias razones para no imitar las compras de los grandes inversores:
+  - **Retraso**: Cuando la información llega al público, ellos ya han comprado.
+  - **Falta de contexto**: No sabemos qué porcentaje de su patrimonio han utilizado.
+  - **Acuerdos privados**: Pueden haber llegado a acuerdos que no conocemos.
+
+### 8.5 Si utiliza más de una estrategia, utilice cuentas separadas para cada una de ellas
+- Utilizar cuentas separadas para cada estrategia ayuda a evaluar resultados de forma clara y evita la mezcla de decisiones.
+
+### 8.6 La psicología en Bolsa es tan importante o más que el conocimiento intelectual
+- No hay que dejarse influir por la codicia ni por el miedo.
+- La disciplina emocional es tan crucial como el análisis racional.
+
+### 8.9 ¿De dónde viene el nombre de "renta variable"?
+- Ser accionista de una empresa implica recibir una parte proporcional de sus beneficios.
+- La relación con la empresa suele ser a largo plazo y las rentas no son fijas, sino variables.
+
+### 8.10 Los bancos de inversión viven de operar en el mercado, no de dar buenos consejos a los particulares
+- A los bancos de inversión les conviene recomendar comprar cuando ellos quieren vender y viceversa.
+- No siempre sus consejos están alineados con los intereses del pequeño inversor.
+
+## CAPÍTULO 9. CÓMO VIVIR DE LAS RENTAS
+
+### 9.1 Vivir de los dividendos
+- El inversor debe gastar sólo los dividendos cobrados.
+- Es fundamental no vender acciones para gastar ese dinero, ya que eso es consumir el capital, no vivir de la renta.
+
+### 9.3 Por qué los ETF tampoco me parecen adecuados para esta estrategia de inversión
+- Comprar empresas cuando entran en los índices suele implicar comprar caro; venderlas al salir es vender barato, justo lo que hace un ETF.
+- Los buenos ETF, que toman décadas como referencia, seleccionan mejor, pero:
+  - Compras todas las empresas a la vez, sin discriminar.
+  - Tienen un problema de seguridad jurídica: no eres dueño de las empresas subyacentes.
+  - Si compras ETF a través de un banco grande, pagas muchas comisiones.
+- Son útiles para operaciones a medio plazo en mercados que no conocemos bien (China, Japón, etc.).
+
+### 9.5 ¿Y los planes de pensiones, con sus ventajas fiscales?
+- Son realmente fondos de inversión con características especiales por ley.
+- Están ligados a la edad de jubilación, por lo que no son líquidos.
+- Existe el riesgo de que el Estado cambie las reglas "por tu propio bien".
+- La fiscalidad es favorable al aportar, pero desfavorable al rescatar: mucho cuidado.
+- Las ventajas fiscales no compensan los inconvenientes.
+- Los planes de renta fija son aún peores.
+
+---
+
+## GLOSARIO
+
+**Dotar de provisiones**: Práctica habitual de bancos y empresas. Consiste en apartar una parte del dinero ganado, que no se refleja como beneficio, para hacer frente a posibles pérdidas futuras.
