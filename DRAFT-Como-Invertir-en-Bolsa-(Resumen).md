@@ -18,59 +18,59 @@
 
 # CAPÍTULO 3: ESTRATEGIA PROPUESTA
 
-## 💰 Importancia del dividendo  
+## Importancia del dividendo  💰 
 - Las empresas más rentables a largo plazo suelen **repartir dividendos** regularmente.  
 - El dividendo aporta **estabilidad** y permite obtener **ingresos pasivos en la jubilación**.  
 
-## 🛡️ Diversificación para reducir riesgos  
+## Diversificación para reducir riesgos   🛡️ 
 - No se diversifica para **maximizar rentabilidad**, sino para **minimizar riesgos**.  
 - Se debe diversificar por:  
-  - **📌 Sectores**: Evitar concentración en un solo sector.  
-  - **🏢 Empresas**: Analizar cada empresa individualmente.  
-  - **📆 Tiempo**: Invertir gradualmente para evitar entrar en el peor momento.  
-  - **🌎 Geografía**: Analizar dónde tiene realmente su negocio la empresa.  
+  - **Sectores** 📌: Evitar concentración en un solo sector.  
+  - **Empresas** 🏢: Analizar cada empresa individualmente.  
+  - **Tiempo** 📆: Invertir gradualmente para evitar entrar en el peor momento.  
+  - **Geografía** 🌎: Analizar dónde tiene realmente su negocio la empresa.  
 - **Límites recomendados:**  
   - **Máx. 20%** de la cartera en un solo sector.  
   - **Máx. 5%** de la cartera en una sola empresa.  
 
-## 📉 Manejo de crisis y caídas del mercado  
+## Manejo de crisis y caídas del mercado  📉 
 - En grandes caídas, la clave es **no vender por pánico**.  
 - Los mejores inversores **compran cuando los demás venden**.  
 - La mayor dificultad es **psicológica**: resistir la tentación de vender en momentos de incertidumbre.  
 
-## ❌ Errores a evitar  
+## Errores a evitar  ❌ 
 - No invertir en **lo que no se entiende**.  
 - No tomar decisiones por **aburrimiento**.  
 - No vender solo porque la cotización **sube, baja o está lateral**.  
 
-## 🔄 ¿Cuándo vender?  
+## ¿Cuándo vender?  🔄
 - La estrategia es **"Comprar y Mantener"**; vender puede hacernos **perder grandes subidas**.  
 - Si se quiere proteger capital sin vender, se pueden usar **opciones put**.  
 
-## 📉 Previsión de caídas  
+## Previsión de caídas  📉 
 - En lugar de vender acciones y pagar **impuestos**, es mejor cubrirse con **opciones put**.  
 - La **línea Avance/Descenso** puede ayudar a detectar **techos de mercado**. TODO: Mas info al respecto
 
 
-## 🔄 Ventajas y desventajas de la rotación de empresas  
+## Ventajas y desventajas de la rotación de empresas  🔄 
 - Si tienes **mucha experiencia**, puedes vender parcialmente valores sobrevalorados para comprar otros infravalorados.  
 - **Desventaja:** Cada venta con ganancias implica **impuestos** sobre el beneficio.  
 - **Ventaja:** Ayuda a **equilibrar la cartera** más rápidamente cuando un activo pesa demasiado en ella.  
 
-📌 *Ejemplo personal: lo mismo sucede con Bitcoin cuando su peso en cartera es desproporcionado.*  
+   *Ejemplo personal: 📌 lo mismo sucede con Bitcoin cuando su peso en cartera es desproporcionado.*
 
 ---
 
-## 🏗️ Cómo reorganizar una cartera de acciones y fondos  
+## Cómo reorganizar una cartera de acciones y fondos  🏗️ 
 - Un error común es mantener indefinidamente empresas de **mala calidad**, esperando que se recuperen. 📌 Ejemplo personal: Paypal. 
 - No hay una forma **perfecta** de situar los *stop-loss*, por lo que no conviene obsesionarse con ello.  
 - Si tienes una empresa de calidad, pero dudas sobre su valoración:  
   - **Opción:** Vender inmediatamente o colocar un *stop-loss*.  
-- 🔗 [Foro de Bolsa e inversiones](http://www.invertirenbolsa.info/foro-inversiones)  
+- [Foro de Bolsa e inversiones](http://www.invertirenbolsa.info/foro-inversiones)  🔗 
 
 ---
 
-## ❓ ¿Qué podría hacer que esta estrategia dejara de funcionar?  
+## ¿Qué podría hacer que esta estrategia dejara de funcionar? ❓  
 - **Eventos extremos:**  
   - **Guerras y crisis graves:** Históricamente, los inversores en bolsa han recuperado su **poder adquisitivo** más rápido.  
   - **Hiperinflación:** El dinero pierde su valor casi por completo, entonces activos como **acciones, inmuebles y tierras de cultivo** mantienen mejor su valor.  
@@ -78,7 +78,7 @@
 
 ---
 
-## 📉 La burbuja de Japón en los 80 y sus lecciones  
+## La burbuja de Japón en los 80 y sus lecciones  📉 
 - **Lección clave:** Detectar una **burbuja irracional** y mantenerse al margen.  
 - Fueron los inversores de **largo plazo y análisis fundamental** quienes advirtieron la burbuja en Japón.  
 - **Conclusión:** Seguir los fundamentos y no dejarse llevar por la euforia.  
@@ -88,59 +88,59 @@
 # CAPÍTULO 4: CÓMO ELEGIR LOS SECTORES EN LOS QUE INVERTIR  
 
 - **Cada empresa es única** y debe analizarse individualmente.  
-- 🔗 [Histórico de dividendos](https://www.invertirenbolsa.info/historico_dividendos.htm)  
+- [Histórico de dividendos](https://www.invertirenbolsa.info/historico_dividendos.htm)  🔗 
 
-## ✈️ 4.1 Aerolíneas  
+## 4.1 Aerolíneas  ✈️ 
 - Uno de los **sectores menos recomendables** para inversión a largo plazo debido a su alta volatilidad.  
 
-## 🚰 4.2 Agua  
+## 4.2 Agua  🚰 
 - **Negocio muy estable** y adecuado para el largo plazo.  
 - **Privatización** de empresas públicas de agua genera oportunidades de inversión con margen de mejora.  
 
-## 🍞 4.3 Alimentación  
+## 4.3 Alimentación  🍞 
 - Similar al sector del agua en estabilidad.  
 - **Factores clave:**  
   - **Distribuidores vs. marcas:** Las marcas fuertes (ej. Coca-Cola) tienen más poder sobre los supermercados.  
   - **Crecimiento con la globalización.**  
-- 📌 *"Todo el mundo necesita comer, y eso no cambiará."*  
+- *"Todo el mundo necesita comer, y eso no cambiará."*  📌 
 
-## 🚗 4.4 Automóviles  
+## 4.4 Automóviles  🚗 
 - Sector **cíclico y competitivo**.  
 - No apto sin experiencia.
 - **Recomendación:** Si en la cartera cada empresa pesa máx. **5%**, a automovilísticas darles un máx. del **2.5%**.  
 
-## 🛣️ 4.5 Autopistas e infraestructuras  
+## 4.5 Autopistas e infraestructuras  🛣️ 
 - **Uno de los sectores más estables**.  
 - La privatización de infraestructuras ayuda a **reducir gasto público** y mejora la rentabilidad.  
 
-## 🏦 4.6 Bancos comerciales  
+## 4.6 Bancos comerciales  🏦 
 - **Factores clave a vigilar en un banco:**  
   - **Apalancamiento excesivo** ya que aumenta el riesgo.  
   - **Sobrevaloración inmobiliaria** puede afectar su estabilidad.  
 - La **alta barrera de entrada** favorece a los bancos bien gestionados.  
 
-## 📈 4.7 Bancos de inversión  
+## 4.7 Bancos de inversión  📈 
 - **Alto riesgo y alta volatilidad.**  
 - Sus resultados varían mucho año a año.  
 - No son recomendables para inversión a largo plazo.  
 
-## 🧬 4.8 Biotecnología  
+## 4.8 Biotecnología  🧬 
 - **Sector muy inestable**, no adecuado para inversión a largo plazo.  
 
-## 🏗️ 4.9 Construcción  
+## 4.9 Construcción  🏗️ 
 - **Históricamente rentable** en España, pero muy cíclico.  
 - **Estrategia:** Empresas constructoras que hayan diversificado hacia infraestructuras más estables.  
 
-## 🛍️ 4.10 Consumo  
+## 4.10 Consumo  🛍️ 
 - Similar a **alimentación**, con una gran estabilidad.  
 - **Marcas fuertes** tienen ventaja sobre distribuidores.  
 
-##  4.11 Distribución  🏬
+## 4.11 Distribución 🏬
 - **Ventaja competitiva:** Rotación rápida de productos y gestión de caja.  
 - Empresas como **Mercadona** generan ingresos antes de pagar a proveedores, lo que mejora su rentabilidad.  
 - **Estrategia:** Identificar a los **líderes de cada sector**.  
 
-##  4.12 Eléctricas  ⚡
+## 4.12 Eléctricas  ⚡
 - **Negocio seguro y constante.**  
 - No crecen rápido, pero ofrecen **ingresos predecibles**.  
 
@@ -155,27 +155,27 @@
 - Su desempeño depende de:  
   - **Empresas dentro del holding**.  
   - **Capacidades del gestor.**  
-- 📌 Ejemplo: Berkshire Hathaway (*BRK*). Entender en que invierten 
+- Ejemplo: 📌  Berkshire Hathaway (*BRK*). Entender en que invierten 
 
-## 4.16 Industriales   🏭
+## 4.16 Industriales 🏭
 - **Factores clave:**  
   - Empresas con **ingresos recurrentes** (ej. mantenimiento de ascensores) son más estables.  
 
-## 4.17 Inmobiliarias  🏠 
+## 4.17 Inmobiliarias 🏠 
 - **Dos tipos:**  
   - **Patrimonialistas** (alquiler) → Más estables.  
   - **Promotoras** (construcción) → Más cíclicas y riesgosas.  
 - **Estrategia:** Evitar este sector salvo que haya clara infravaloración.  
 
-## 4.18 Medios de comunicación  📰 
+## 4.18 Medios de comunicación 📰 
 - Warren Buffett solía invertir en ellos, pero la **competencia online ha cambiado el sector**.  
 - Actualmente, es un sector con **muchos riesgos**.  
 
-## 4.19 Petroleras  🛢️ 
+## 4.19 Petroleras 🛢️ 
 - Difícil predecir el **futuro del petróleo**.  
 - **Estrategia:** Solo invertir cuando estén claramente **infravaloradas**.  
 
-## 4.20 Químicas  🧪 
+## 4.20 Químicas 🧪 
 - Sector inestable y **poco adecuado** para inversión a largo plazo.  
 
 ## 4.21 Seguros 🔒   
@@ -188,11 +188,11 @@
 - **Alta rentabilidad potencial, pero con alto riesgo.**  
 - Es el sector donde **se puede ganar o perder más dinero en menos tiempo.**  
 
-## 4.23 Telecomunicaciones  📡 
+## 4.23 Telecomunicaciones 📡 
 - **Negocio estable** con ingresos recurrentes.  
 - Empresas de telecomunicaciones suelen ser **defensivas** en el mercado.  
 
-🏛️ CAPÍTULO 5: CÓMO ELEGIR LAS EMPRESAS EN LAS QUE INVERTIR  
+CAPÍTULO 5: CÓMO ELEGIR LAS EMPRESAS EN LAS QUE INVERTIR 🏛️ 
 
 ## 5.1 El negocio de la empresa y sus planes de futuro  
 
@@ -242,7 +242,7 @@ El balance muestra **lo que tiene y lo que debe la empresa**:
 - **Pasivo**: Todo lo que debe la empresa.  
 - **Patrimonio neto**: Diferencia entre activo y pasivo: es el dinero de los accionistas.  
 
-#### 📌 Valor contable por acción (Book Value Per Share)  
+#### Valor contable por acción (Book Value Per Share)  📌 
 
 El valor contable es solo una aproximación al valor real de la empresa. No siempre refleja el verdadero valor de los activos, ya que estos pueden tener un precio de mercado diferente.  
 
