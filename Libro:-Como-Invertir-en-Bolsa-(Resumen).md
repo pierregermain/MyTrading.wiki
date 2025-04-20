@@ -896,44 +896,44 @@ Resumen de lo visto hasta ahora para que sirva como guía práctica:
 - **Inversores emocionales vs. racionales**: Los inversores emocionales suelen ser más numerosos y tienden a vender impulsivamente, lo que lleva a caídas de precios. Sin embargo, cuando ya no quedan más acciones para vender, los precios dejan de caer.
 - **Estrategia**: El mercado llega al suelo cuando todos los inversores emocionales han vendido, y el precio ya no puede bajar más. A partir de ahí, los precios empiezan a subir, especialmente cuando una mala noticia o la necesidad de liquidez provoca una venta, lo que genera más oportunidades de compra a la baja.
 
-### 8.2 Qué son las OPAs y cómo actuar ante ellas
+## 8.2 Qué son las OPAs y cómo actuar ante ellas
 
 - **OPAs**: Las Ofertas Públicas de Adquisición (OPA) suelen ocurrir cuando un comprador ofrece un precio para adquirir una empresa. En algunos casos, si el precio no es suficientemente atractivo, la cotización de la empresa puede caer por debajo del precio de la OPA.
 - **Estrategia**: En ocasiones, puede no tener sentido no acudir a la OPA si se prevé que el precio caerá por debajo de la oferta. Las empresas que están en proceso de OPA suelen tener una revalorización inferior a la media del mercado.
 
-### 8.3 Cómo aprovechar las ineficiencias de las ecuaciones de canje en las fusiones de empresas
+## 8.3 Cómo aprovechar las ineficiencias de las ecuaciones de canje en las fusiones de empresas
 
 - **Ineficiencias**: En las fusiones de empresas, las ecuaciones de canje (cómo se intercambian las acciones) pueden generar ineficiencias que los inversores astutos pueden aprovechar, comprando las acciones a precios inferiores a su valor real tras la fusión.
 
-### 8.4 Es peligroso seguir los movimientos de los grandes inversores
+## 8.4 Es peligroso seguir los movimientos de los grandes inversores
 
 - Existen varias razones para no imitar las compras de los grandes inversores:
   - **Retraso**: Cuando la información llega al público, ellos ya han comprado.
   - **Falta de contexto**: No sabemos qué porcentaje de su patrimonio han utilizado.
   - **Acuerdos privados**: Pueden haber llegado a acuerdos que no conocemos.
 
-### 8.5 Si utiliza más de una estrategia, utilice cuentas separadas para cada una de ellas
+## 8.5 Si utiliza más de una estrategia, utilice cuentas separadas para cada una de ellas
 - Utilizar cuentas separadas para cada estrategia ayuda a evaluar resultados de forma clara y evita la mezcla de decisiones.
 
-### 8.6 La psicología en Bolsa es tan importante o más que el conocimiento intelectual
+## 8.6 La psicología en Bolsa es tan importante o más que el conocimiento intelectual
 - No hay que dejarse influir por la codicia ni por el miedo.
 - La disciplina emocional es tan crucial como el análisis racional.
 
-### 8.9 ¿De dónde viene el nombre de "renta variable"?
+## 8.9 ¿De dónde viene el nombre de "renta variable"?
 - Ser accionista de una empresa implica recibir una parte proporcional de sus beneficios.
 - La relación con la empresa suele ser a largo plazo y las rentas no son fijas, sino variables.
 
-### 8.10 Los bancos de inversión viven de operar en el mercado, no de dar buenos consejos a los particulares
+## 8.10 Los bancos de inversión viven de operar en el mercado, no de dar buenos consejos a los particulares
 - A los bancos de inversión les conviene recomendar comprar cuando ellos quieren vender y viceversa.
 - No siempre sus consejos están alineados con los intereses del pequeño inversor.
 
-## CAPÍTULO 9. CÓMO VIVIR DE LAS RENTAS
+# CAPÍTULO 9. CÓMO VIVIR DE LAS RENTAS
 
-### 9.1 Vivir de los dividendos
+## 9.1 Vivir de los dividendos
 - El inversor debe gastar sólo los dividendos cobrados.
 - Es fundamental no vender acciones para gastar ese dinero, ya que eso es consumir el capital, no vivir de la renta.
 
-### 9.3 Por qué los ETF tampoco me parecen adecuados para esta estrategia de inversión
+## 9.3 Por qué los ETF tampoco me parecen adecuados para esta estrategia de inversión
 - Comprar empresas cuando entran en los índices suele implicar comprar caro; venderlas al salir es vender barato, justo lo que hace un ETF.
 - Los buenos ETF, que toman décadas como referencia, seleccionan mejor, pero:
   - Compras todas las empresas a la vez, sin discriminar.
@@ -941,7 +941,7 @@ Resumen de lo visto hasta ahora para que sirva como guía práctica:
   - Si compras ETF a través de un banco grande, pagas muchas comisiones.
 - Son útiles para operaciones a medio plazo en mercados que no conocemos bien (China, Japón, etc.).
 
-### 9.5 ¿Y los planes de pensiones, con sus ventajas fiscales?
+## 9.5 ¿Y los planes de pensiones, con sus ventajas fiscales?
 - Son realmente fondos de inversión con características especiales por ley.
 - Están ligados a la edad de jubilación, por lo que no son líquidos.
 - Existe el riesgo de que el Estado cambie las reglas "por tu propio bien".
@@ -951,6 +951,6 @@ Resumen de lo visto hasta ahora para que sirva como guía práctica:
 
 ---
 
-## GLOSARIO
+# GLOSARIO
 
 **Dotar de provisiones**: Práctica habitual de bancos y empresas. Consiste en apartar una parte del dinero ganado, que no se refleja como beneficio, para hacer frente a posibles pérdidas futuras.
