@@ -475,7 +475,7 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
 
 Una **ampliación de capital liberada** y la **entrega de acciones de autocartera** son operaciones distintas aunque puedan parecer similares. En una ampliación liberada, los accionistas reciben nuevas acciones gratis, sin aportar dinero, pero **su porcentaje de participación no cambia**, por lo que **no ganan ni pierden nada**.
 
-### 📌 Puntos clave:
+##### 📌 Puntos clave:
 
 - Una ampliación de capital liberada **no altera el patrimonio del accionista**, a menos que este **venda sus derechos**. En ese caso, sí pierde parte de su participación en la empresa, porque **vende parte de su capital**, no recibe una renta como en un dividendo en efectivo.
 
@@ -490,17 +490,17 @@ Una **ampliación de capital liberada** y la **entrega de acciones de autocarter
   - Luego se eliminan acciones en autocartera.
   - Esto puede **aumentar el porcentaje de participación** de quienes acudieron a la ampliación.
 
-### 💡 Diferencias clave:
+##### 💡 Diferencias clave:
 
 - **Dividendo en efectivo** = Cobro de renta sin perder patrimonio.
 - **Venta de derechos** = Reducción de patrimonio (se vende parte del capital).
 
-### 📦 Casos excepcionales:
+##### 📦 Casos excepcionales:
 
 En raras ocasiones, las empresas reparten **acciones de filiales** como dividendo extraordinario.  
 Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena 3.
 
-### ✅ En resumen
+##### ✅ En resumen
 
 - **Ampliación de capital liberada**: te dan más acciones gratis, pero no cambia tu porcentaje si no vendes los derechos.
 - **Vender derechos**: te da dinero, pero pierdes parte de tu empresa.
