@@ -465,5 +465,46 @@ Un punto clave: **pase lo que pase, la empresa no puede exigir a sus accionistas
   - No hay salida de dinero desde la empresa.
   - El número de acciones aumenta, pero el valor total de la empresa no cambia.
   - Se diluye el valor por acción: el pastel es el mismo, pero repartido en más trozos.
+- Vender los derechos en la ampliación de capital:
+  - El accionista recibe dinero por sus acciones.
+  - El accionista pierde derecho sobre la empresa.
 
-TODO: LEER Note - Page 283 · Location 3861
+---
+
+#### Resumen: Ampliación de Capital Liberada vs. Autocartera
+
+Una **ampliación de capital liberada** y la **entrega de acciones de autocartera** son operaciones distintas aunque puedan parecer similares. En una ampliación liberada, los accionistas reciben nuevas acciones gratis, sin aportar dinero, pero **su porcentaje de participación no cambia**, por lo que **no ganan ni pierden nada**.
+
+### 📌 Puntos clave:
+
+- Una ampliación de capital liberada **no altera el patrimonio del accionista**, a menos que este **venda sus derechos**. En ese caso, sí pierde parte de su participación en la empresa, porque **vende parte de su capital**, no recibe una renta como en un dividendo en efectivo.
+
+- Si otro inversor compra esos derechos y los canjea por acciones, pasa a tener el porcentaje de la empresa que el accionista original ha perdido.
+
+- En una **variante** de la ampliación liberada, la empresa puede **comprar los derechos** a los accionistas y **no ejercerlos**, reduciendo así la dilución total. En este caso:
+  - Los que acuden a la ampliación pueden **aumentar su participación**.
+  - Los que venden pierden menos participación que en una ampliación normal.
+
+- Otra variante es combinar una ampliación de capital liberada con una **amortización de autocartera**:
+  - Se emiten acciones nuevas.
+  - Luego se eliminan acciones en autocartera.
+  - Esto puede **aumentar el porcentaje de participación** de quienes acudieron a la ampliación.
+
+### 💡 Diferencias clave:
+
+- **Dividendo en efectivo** = Cobro de renta sin perder patrimonio.
+- **Venta de derechos** = Reducción de patrimonio (se vende parte del capital).
+
+### 📦 Casos excepcionales:
+
+En raras ocasiones, las empresas reparten **acciones de filiales** como dividendo extraordinario.  
+Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena 3.
+
+### ✅ En resumen
+
+- **Ampliación de capital liberada**: te dan más acciones gratis, pero no cambia tu porcentaje si no vendes los derechos.
+- **Vender derechos**: te da dinero, pero pierdes parte de tu empresa.
+- **Dividendo**: te da dinero sin perder nada.
+- **Autocartera + ampliación**: puede aumentar tu parte de la empresa sin que hagas nada.
+- **Dividendos raros**: a veces reparten acciones de otras empresas como regalo.
+
