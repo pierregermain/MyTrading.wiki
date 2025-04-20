@@ -192,7 +192,7 @@
 - **Negocio estable** con ingresos recurrentes.  
 - Empresas de telecomunicaciones suelen ser **defensivas** en el mercado.  
 
-CAPÍTULO 5: CÓMO ELEGIR LAS EMPRESAS EN LAS QUE INVERTIR 🏛️ 
+# CAPÍTULO 5: CÓMO ELEGIR LAS EMPRESAS EN LAS QUE INVERTIR 🏛️ 
 
 ## 5.1 El negocio de la empresa y sus planes de futuro  
 
