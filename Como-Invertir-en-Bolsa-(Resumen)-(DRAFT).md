@@ -557,6 +557,13 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 
 - Lo más importante para el inversor es el **valor contable por acción**, igual que sucede con el **beneficio total** de una empresa y su **beneficio por acción**.
 - En el **patrimonio neto** de una empresa grande, si tiene una filial, esta se incluye por el importe total. Sin embargo, en el patrimonio neto atribuido a la sociedad dominante se restan las partes que no le corresponden, reflejando mejor la realidad de lo que posee la empresa grande.
-- ==Lo más importante del **valor contable** para el inversor medio es buscar empresas que tengan **perspectivas de aumentar sus beneficios** en el futuro y **coticen por debajo de su valor contable**, porque probablemente estén **infravaloradas**.==
+- **Lo más importante** del **valor contable** para el inversor medio es buscar empresas que tengan **perspectivas de aumentar sus beneficios** en el futuro y **coticen por debajo de su valor contable**, porque probablemente estén **infravaloradas**.
 
+### 📈 5.6.11 ROE y ROCE 💡
+
+- **ROE** son las siglas de **Return On Equity** (Retorno sobre el Patrimonio).
+- El **ROCE** muestra la rentabilidad que la empresa está obteniendo sobre todo el dinero que utiliza, tanto el de los accionistas (patrimonio neto) como el dinero que ha pedido prestado. Su fórmula es: 
+  - **ROCE = EBIT / (patrimonio neto + deuda neta)**.
+- El **ROE** y el **ROCE** son muy complementarios y, utilizados conjuntamente, ofrecen una visión más completa de la empresa.
+- Lo deseable es que tanto el **ROE** como el **ROCE** aumenten en el futuro.
 
