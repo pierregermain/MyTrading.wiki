@@ -567,3 +567,17 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 - El **ROE** y el **ROCE** son muy complementarios y, utilizados conjuntamente, ofrecen una visión más completa de la empresa.
 - Lo deseable es que tanto el **ROE** como el **ROCE** aumenten en el futuro.
 
+### 5.6.12 Beneficios ordinarios y extraordinarios
+ - sólo deben tenerse en cuenta los beneficios ordinarios.
+
+### 🛣️ 5.7.1 Autopistas e infraestructuras 🚗
+
+- Cuando la **concesión** está madura, se convierte en una gran generadora de **liquidez**.
+- Las **autopistas** son uno de los **negocios de menor riesgo** que existen, además de entregar **altos dividendos** a sus accionistas.
+- Al analizar una empresa concesionaria de autopistas, es importante fijarse en los siguientes datos:
+  - **Intensidad Media Diaria (IMD)** del tráfico.
+- El **crecimiento del beneficio por acción (BPA)** y de los **dividendos** de una empresa concesionaria dependerá del crecimiento de la **IMD** y de las **tarifas**, sin olvidar el **coste de su deuda**.
+
+
+
+
