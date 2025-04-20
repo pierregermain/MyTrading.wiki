@@ -645,7 +645,7 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 
 - Los **gestores** de las empresas tienen como objetivo principal aumentar la rentabilidad para los accionistas, no simplemente aumentar el tamaño de la empresa a costa de **reducir la rentabilidad** de los accionistas existentes. Una ampliación de capital debe tener un propósito claro, como financiar un proyecto que genere una rentabilidad superior a la dilución causada por la emisión de nuevas acciones.
 
-### 5.9 Las amortizaciones de autocartera, una de las mejores formas de aumentar la riqueza de los accionistas 📈
+## 5.9 Las amortizaciones de autocartera, una de las mejores formas de aumentar la riqueza de los accionistas 📈
 
 - **Autocartera (Buybacks)**: La compra de acciones propias por parte de la empresa, cuando se hace en cantidades relativamente importantes durante una bajada fuerte de la cotización, es vista como una **señal positiva**. Esto indica que la empresa confía en su propio valor y considera sus acciones infravaloradas.
 
@@ -659,7 +659,7 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 
 - Un ejemplo de una empresa que implementó correctamente la compra de acciones para amortización de autocartera fue la **tabaquera hispano-francesa Altadis**.
 
-### 5.10 Qué son los tipos de cambio constantes y para qué sirven 💱
+## 5.10 Qué son los tipos de cambio constantes y para qué sirven 💱
 
 - El concepto de **tipos de cambio constantes** es utilizado por empresas que tienen negocios en diferentes divisas para presentar sus resultados de manera coherente y comparable a lo largo del tiempo.
 
@@ -667,7 +667,7 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 
 - Los **tipos de cambio constantes** se utilizan para neutralizar ese efecto. De forma coloquial, se puede entender como "si este año las divisas se cambiaran igual que el año pasado", eliminando así el impacto de las variaciones en el tipo de cambio y permitiendo una comparación más precisa de los resultados.
 
-### 5.11 Cuál es la utilidad de los informes de los analistas y de sus precios objetivo 📊
+## 5.11 Cuál es la utilidad de los informes de los analistas y de sus precios objetivo 📊
 
 - Los **informes de los analistas** y sus **precios objetivo** son muy útiles por varias razones:
 
@@ -685,7 +685,7 @@ Ejemplo: En 2003, Telefónica repartió entre sus accionistas acciones de Antena
 
   - Generalmente, estos informes **se facilitan de forma gratuita** a los clientes de los bancos o instituciones que realizan el análisis.
 
-### 5.12 Es vital e imprescindible diferenciar “bajo” de “barato” y “alto” de “caro” ⚖️
+## 5.12 Es vital e imprescindible diferenciar “bajo” de “barato” y “alto” de “caro” ⚖️
 
 - **Alto** y **bajo** se refieren únicamente a la **cotización actual** de una empresa y su relación con cotizaciones pasadas, no al **valor real** de la empresa.
 
